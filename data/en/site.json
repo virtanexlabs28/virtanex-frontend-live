@@ -88,7 +88,7 @@
   ],
   "stats": [
     {
-      "value": "10",
+      "value": "11",
       "label": "Service disciplines",
       "detail": "From custom software to industrial IoT"
     },
@@ -160,10 +160,10 @@
       "href": "/services",
       "kicker": "What We Do",
       "title": "Services built around your business.",
-      "description": "Ten engineering disciplines, one accountable team. From custom software and AI to cloud infrastructure and industrial IoT.",
+      "description": "Eleven engineering disciplines, one accountable team. From custom software and AI to cloud infrastructure and industrial IoT.",
       "image": "https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=75",
       "imageAlt": "Colleagues working together around a laptop in a bright office",
-      "blurb": "Ten disciplines from custom software to industrial IoT.",
+      "blurb": "Eleven disciplines from custom software to industrial IoT.",
       "metaTitle": "Services",
       "metaDescription": "Custom software, AI, data engineering, integration, automation, cloud, product, design, QA, and IoT, delivered by one accountable team."
     },

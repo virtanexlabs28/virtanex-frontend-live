@@ -29,7 +29,7 @@ All copy lives in JSON files in [`data/<language>/`](data) (English is `data/en`
 | File                     | Contents                                                              |
 | ------------------------ | --------------------------------------------------------------------- |
 | `site.json`              | Company info, contact, hero text, nav, stats, booking & inquiry forms |
-| `services.json`            | The 10 services: capabilities, deliverables, stack, ideal-for         |
+| `services.json`            | The 11 services: capabilities, deliverables, stack, ideal-for         |
 | `technologies.json`        | Tech stack categories and items                                       |
 | `process.json`             | 7-phase engineering lifecycle                                         |
 | `company.json`             | Values, industries, engagement models, security, team, partners, why  |

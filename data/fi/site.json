@@ -88,7 +88,7 @@
   ],
   "stats": [
     {
-      "value": "10",
+      "value": "11",
       "label": "Palvelualuetta",
       "detail": "Räätälöidyistä ohjelmistoista teollisuuden IoT-ratkaisuihin"
     },
@@ -160,10 +160,10 @@
       "href": "/services",
       "kicker": "Mitä teemme",
       "title": "Palvelut, jotka on rakennettu liiketoimintasi ympärille.",
-      "description": "Kymmenen osaamisaluetta, yksi vastuullinen tiimi. Räätälöidyistä ohjelmistoista ja tekoälystä pilvi-infrastruktuuriin ja teollisuuden IoT-ratkaisuihin.",
+      "description": "Yksitoista osaamisaluetta, yksi vastuullinen tiimi. Räätälöidyistä ohjelmistoista ja tekoälystä pilvi-infrastruktuuriin ja teollisuuden IoT-ratkaisuihin.",
       "image": "https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=75",
       "imageAlt": "Työtoverit työskentelevät yhdessä kannettavan ääressä valoisassa toimistossa",
-      "blurb": "Kymmenen osaamisaluetta räätälöidyistä ohjelmistoista teollisuuden IoT-ratkaisuihin.",
+      "blurb": "Yksitoista osaamisaluetta räätälöidyistä ohjelmistoista teollisuuden IoT-ratkaisuihin.",
       "metaTitle": "Palvelut",
       "metaDescription": "Räätälöidyt ohjelmistot, tekoäly, datatekniikka, integraatiot, automaatio, pilvi, tuotekehitys, suunnittelu, laadunvarmistus ja IoT yhdeltä vastuulliselta tiimiltä."
     },

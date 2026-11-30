@@ -1,7 +1,7 @@
 {
   "intro": {
     "kicker": "Palveluluettelo",
-    "title": "Kymmenen teknisen huippuosaamisen aluetta",
+    "title": "Yksitoista teknisen huippuosaamisen aluetta",
     "description": "Itsenäisistä SaaS-tuotteista tekoälyputkistoihin ja teollisuuden telemetriaan: yksi tiimi kattaa koko tien ideasta tuotantoon ja pitää ratkaisun käynnissä sen jälkeenkin."
   },
   "services": [
@@ -31,13 +31,57 @@
         "Automaattinen testisarja ja CI-putkisto",
         "Käyttöönotto- ja luovutusdokumentaatio"
       ],
-      "technologies": ["Next.js", "React", "TypeScript", "Node.js", "NestJS", "PostgreSQL"],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "NestJS",
+        "PostgreSQL"
+      ],
       "idealFor": "Organisaatioille, jotka korvaavat taulukkolaskentaa, vanhoja työkaluja tai manuaalisia prosesseja omaan toimintatapaansa räätälöidyllä ohjelmistolla.",
       "engagement": "Projektipohjainen tai omistautunut tiimi"
     },
     {
-      "id": "ai-ml",
+      "id": "mobile-application",
       "number": "02",
+      "icon": "Smartphone",
+      "title": "Mobiilisovelluskehitys",
+      "short": "Mobiilisovellukset",
+      "summary": "Suunnittelemme ja rakennamme iOS- ja Android-mobiilisovelluksia, joita on mukava käyttää ja joihin yritys voi luottaa.",
+      "overview": "Hyvä mobiilisovellus on yksinkertainen, nopea ja luotettava. Rakennamme natiivi- ja monialustasovelluksia selkeällä arkkitehtuurilla, liitämme ne taustajärjestelmääsi ja rajapintoihin ja viemme ne ensimmäisestä prototyypistä sovelluskauppojen julkaisuun ja jatkuviin päivityksiin.",
+      "capabilities": [
+        "Monialustasovellukset iOS:lle ja Androidille",
+        "Natiivi Android- ja iOS-kehitys",
+        "Mobiilisovelluksen käyttöliittymä- ja käyttökokemussuunnittelu",
+        "Taustajärjestelmän ja REST-rajapintojen integrointi",
+        "Tunnistautuminen ja käyttäjätilit",
+        "Push-ilmoitukset",
+        "Offline-tila ja tietojen synkronointi",
+        "Maksut ja sovelluksensisäiset ostokset",
+        "Julkaisu App Storeen ja Google Playhin",
+        "Sovelluksen ylläpito ja päivitykset"
+      ],
+      "deliverables": [
+        "Testatut iOS- ja Android-versiot, valmiina sovelluskauppoihin",
+        "Täydet oikeudet lähdekoodiin",
+        "Rajapinta- ja arkkitehtuuridokumentaatio",
+        "Julkaisutuki App Storeen ja Google Playhin"
+      ],
+      "technologies": [
+        "Flutter",
+        "React Native",
+        "Kotlin",
+        "Swift",
+        "Firebase",
+        "TypeScript"
+      ],
+      "idealFor": "Yritykset ja startupit, jotka haluavat tavoittaa asiakkaansa tai henkilöstönsä puhelimessa, ensimmäisestä tuotejulkaisusta olemassa olevan järjestelmän oheissovellukseen.",
+      "engagement": "Projektipohjainen tai omistautunut tiimi"
+    },
+    {
+      "id": "ai-ml",
+      "number": "03",
       "icon": "Cpu",
       "title": "Tekoäly ja koneoppiminen",
       "short": "Tekoäly ja koneoppiminen",
@@ -61,13 +105,20 @@
         "Kehotteiden, haun ja suojakaiteiden dokumentaatio",
         "Käytön seuranta ja kustannusten hallinta"
       ],
-      "technologies": ["LLM APIs", "RAG pipelines", "Python", "Vector databases", "Node.js", "PostgreSQL"],
+      "technologies": [
+        "LLM APIs",
+        "RAG pipelines",
+        "Python",
+        "Vector databases",
+        "Node.js",
+        "PostgreSQL"
+      ],
       "idealFor": "Tiimeille, jotka haluavat lisätä avustajia, dokumenttien ymmärrystä tai ennustamista tuotteeseen tai sisäiseen prosessiin ilman tutkimusprojektia.",
       "engagement": "Projektipohjainen tai tekninen konsultointi"
     },
     {
       "id": "data-engineering",
-      "number": "03",
+      "number": "04",
       "icon": "Database",
       "title": "Datatekniikka ja analytiikka",
       "short": "Data ja analytiikka",
@@ -91,13 +142,20 @@
         "Kojetaulut ja ajastetut raportit",
         "Datan laadun tarkistukset ja hälytykset"
       ],
-      "technologies": ["Python", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Docker"],
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker"
+      ],
       "idealFor": "Yrityksille, joiden data on useissa järjestelmissä ja jotka tarvitsevat luotettavaa raportointia, analytiikkaa tai tekoälyvalmiin perustan.",
       "engagement": "Projektipohjainen"
     },
     {
       "id": "system-integration",
-      "number": "04",
+      "number": "05",
       "icon": "GitMerge",
       "title": "Yritysjärjestelmien integraatio",
       "short": "Järjestelmäintegraatio",
@@ -121,13 +179,20 @@
         "Valvonta ja virhehälytykset",
         "Toimintaohjeet käyttö- ja ylläpitotiimeille"
       ],
-      "technologies": ["REST & webhooks", "Node.js", "NestJS", "Python", "PostgreSQL", "n8n"],
+      "technologies": [
+        "REST & webhooks",
+        "Node.js",
+        "NestJS",
+        "Python",
+        "PostgreSQL",
+        "n8n"
+      ],
       "idealFor": "Organisaatioille, jotka yhdistävät ERP-, CRM-, maksu- ja sisäisiä työkaluja tai siltaavat vanhoja järjestelmiä nykyaikaisiin alustoihin.",
       "engagement": "Projektipohjainen tai pitkäaikainen kumppanuus"
     },
     {
       "id": "process-automation",
-      "number": "05",
+      "number": "06",
       "icon": "Workflow",
       "title": "Liiketoimintaprosessien automaatio",
       "short": "Prosessiautomaatio",
@@ -151,13 +216,20 @@
         "Poikkeustilanteiden käsittely ja ihmisen mukanaolo -vaiheet",
         "Tiimin koulutus ja dokumentaatio"
       ],
-      "technologies": ["n8n", "Webhooks & APIs", "Node.js", "Python", "LLM APIs", "PostgreSQL"],
+      "technologies": [
+        "n8n",
+        "Webhooks & APIs",
+        "Node.js",
+        "Python",
+        "LLM APIs",
+        "PostgreSQL"
+      ],
       "idealFor": "Operatiivisille, talous- ja myyntitiimeille, jotka käyttävät tunteja toistuvaan raportointiin, tiedon syöttöön ja hyväksyntöihin.",
       "engagement": "Projektipohjainen"
     },
     {
       "id": "cloud-devops",
-      "number": "06",
+      "number": "07",
       "icon": "Cloud",
       "title": "Pilvi- ja DevOps-tekniikka",
       "short": "Pilvi ja DevOps",
@@ -182,13 +254,19 @@
         "Valvontakojetaulut ja hälytykset",
         "Varmuuskopiointi- ja katastrofipalautumissuunnitelma"
       ],
-      "technologies": ["Docker & Compose", "CI/CD pipelines", "Linux / VPS", "PostgreSQL", "Redis"],
+      "technologies": [
+        "Docker & Compose",
+        "CI/CD pipelines",
+        "Linux / VPS",
+        "PostgreSQL",
+        "Redis"
+      ],
       "idealFor": "Tiimeille, jotka siirtyvät manuaalisista käyttöönotoista automatisoituihin putkistoihin tai tarvitsevat jonkun vastaamaan infrastruktuurin luotettavuudesta.",
       "engagement": "Projektipohjainen tai jatkuva tuki"
     },
     {
       "id": "digital-product",
-      "number": "07",
+      "number": "08",
       "icon": "Layers",
       "title": "Digitaalisten tuotteiden ja SaaS:n kehitys",
       "short": "Tuotteet ja SaaS",
@@ -212,13 +290,20 @@
         "Laskutus- ja tilausintegraatio",
         "Tekninen dokumentaatio tulevia tiimejä varten"
       ],
-      "technologies": ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Docker & Compose", "Figma"],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Docker & Compose",
+        "Figma"
+      ],
       "idealFor": "Perustajille ja tuotetiimeille, jotka tarvitsevat luotettavan kehityskumppanin ensimmäisestä prototyypistä skaalattuun alustaan.",
       "engagement": "Projektipohjainen tai pitkäaikainen kumppanuus"
     },
     {
       "id": "ui-ux",
-      "number": "08",
+      "number": "09",
       "icon": "Palette",
       "title": "UI/UX- ja digitaalisten tuotteiden suunnittelu",
       "short": "UI/UX-suunnittelu",
@@ -241,13 +326,19 @@
         "Uudelleenkäytettävä suunnittelujärjestelmä ja komponenttikirjasto",
         "Klikattavat prototyypit varhaista validointia varten"
       ],
-      "technologies": ["Figma", "Tailwind CSS", "React", "Next.js", "TypeScript"],
+      "technologies": [
+        "Figma",
+        "Tailwind CSS",
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
       "idealFor": "Tiimeille, joilla on toimiva mutta kankea tuote, tai uudelle tuotteelle, joka tarvitsee selkeän ja uskottavan käyttöliittymän alusta asti.",
       "engagement": "Projektipohjainen tai omistautunut tiimi"
     },
     {
       "id": "qa-testing",
-      "number": "09",
+      "number": "10",
       "icon": "CheckCircle2",
       "title": "Ohjelmistotestaus ja laadunvarmistus",
       "short": "Testaus ja QA",
@@ -271,13 +362,18 @@
         "Virheraportit toistovaiheineen",
         "Suorituskyvyn lähtötasot ja havainnot"
       ],
-      "technologies": ["TypeScript", "Python", "CI/CD pipelines", "Docker & Compose"],
+      "technologies": [
+        "TypeScript",
+        "Python",
+        "CI/CD pipelines",
+        "Docker & Compose"
+      ],
       "idealFor": "Tiimeille, jotka julkaisevat nopeasti ja tarvitsevat varmuutta jokaiseen julkaisuun tai riippumattoman laaduntarkistuksen ennen lanseerausta.",
       "engagement": "Projektipohjainen tai omistautunut tiimi"
     },
     {
       "id": "iot-industrial",
-      "number": "10",
+      "number": "11",
       "icon": "Radio",
       "title": "IoT- ja teollisuusohjelmistoratkaisut",
       "short": "IoT ja teollisuus",
@@ -301,7 +397,14 @@
         "Raja-arvo- ja poikkeamahälytykset",
         "Integraatio nykyisiin laitteisiin ja alustoihin"
       ],
-      "technologies": ["Python", "Node.js", "PostgreSQL", "Redis", "Docker & Compose", "Machine Learning"],
+      "technologies": [
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Docker & Compose",
+        "Machine Learning"
+      ],
       "idealFor": "Valmistus-, energia- ja laiteliiketoiminnoille, jotka haluavat näkyvyyttä verkkoon liitettyihin laitteisiinsa ja varhaisen varoituksen vioista.",
       "engagement": "Projektipohjainen tai pitkäaikainen kumppanuus"
     }

@@ -1,7 +1,7 @@
 {
   "intro": {
     "kicker": "Catálogo de servicios",
-    "title": "Diez disciplinas de excelencia técnica",
+    "title": "Once disciplinas de excelencia técnica",
     "description": "Desde productos SaaS independientes hasta pipelines de IA y telemetría industrial, un único equipo cubre todo el recorrido, de la idea a la producción, y lo mantiene en funcionamiento después."
   },
   "services": [
@@ -31,13 +31,57 @@
         "Suite de pruebas automatizadas y pipeline de CI",
         "Documentación de despliegue y traspaso"
       ],
-      "technologies": ["Next.js", "React", "TypeScript", "Node.js", "NestJS", "PostgreSQL"],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "NestJS",
+        "PostgreSQL"
+      ],
       "idealFor": "Organizaciones que sustituyen hojas de cálculo, herramientas heredadas o procesos manuales por software adaptado a su forma de operar.",
       "engagement": "Por proyecto o equipo dedicado"
     },
     {
-      "id": "ai-ml",
+      "id": "mobile-application",
       "number": "02",
+      "icon": "Smartphone",
+      "title": "Desarrollo de aplicaciones móviles",
+      "short": "Apps móviles",
+      "summary": "Diseñamos y desarrollamos aplicaciones móviles para iOS y Android que da gusto usar y en las que las empresas pueden confiar.",
+      "overview": "Una buena app móvil resulta sencilla, rápida y fiable. Desarrollamos apps nativas y multiplataforma con una arquitectura limpia, las conectamos con su backend y sus API, y las acompañamos desde el primer prototipo hasta su publicación en las tiendas y las actualizaciones posteriores.",
+      "capabilities": [
+        "Apps multiplataforma para iOS y Android",
+        "Desarrollo nativo para Android e iOS",
+        "Diseño UI y UX de apps móviles",
+        "Integración con backend y API REST",
+        "Autenticación y cuentas de usuario",
+        "Notificaciones push",
+        "Modo sin conexión y sincronización de datos",
+        "Pagos y compras dentro de la app",
+        "Publicación en App Store y Google Play",
+        "Mantenimiento y actualizaciones de la app"
+      ],
+      "deliverables": [
+        "Compilaciones de iOS y Android probadas, listas para las tiendas",
+        "Propiedad total del código fuente",
+        "Documentación de la API y de la arquitectura",
+        "Apoyo en la publicación en App Store y Google Play"
+      ],
+      "technologies": [
+        "Flutter",
+        "React Native",
+        "Kotlin",
+        "Swift",
+        "Firebase",
+        "TypeScript"
+      ],
+      "idealFor": "Empresas y startups que quieren llegar a sus clientes o a su personal en el móvil, desde el primer lanzamiento de producto hasta una app complementaria para un sistema existente.",
+      "engagement": "Por proyecto o equipo dedicado"
+    },
+    {
+      "id": "ai-ml",
+      "number": "03",
       "icon": "Cpu",
       "title": "Inteligencia artificial y aprendizaje automático",
       "short": "IA y aprendizaje automático",
@@ -61,13 +105,20 @@
         "Documentación de prompts, recuperación y salvaguardas",
         "Monitorización de uso y controles de costes"
       ],
-      "technologies": ["LLM APIs", "RAG pipelines", "Python", "Vector databases", "Node.js", "PostgreSQL"],
+      "technologies": [
+        "LLM APIs",
+        "RAG pipelines",
+        "Python",
+        "Vector databases",
+        "Node.js",
+        "PostgreSQL"
+      ],
       "idealFor": "Equipos que desean incorporar asistentes, comprensión de documentos o predicción a un producto o proceso interno sin necesidad de un proyecto de investigación.",
       "engagement": "Por proyecto o consultoría técnica"
     },
     {
       "id": "data-engineering",
-      "number": "03",
+      "number": "04",
       "icon": "Database",
       "title": "Ingeniería y analítica de datos",
       "short": "Datos y analítica",
@@ -91,13 +142,20 @@
         "Paneles e informes programados",
         "Controles de calidad de datos y alertas"
       ],
-      "technologies": ["Python", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Docker"],
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker"
+      ],
       "idealFor": "Empresas cuyos datos residen en muchos sistemas y que necesitan informes y analítica fiables, o una base preparada para la IA.",
       "engagement": "Por proyecto"
     },
     {
       "id": "system-integration",
-      "number": "04",
+      "number": "05",
       "icon": "GitMerge",
       "title": "Integración de sistemas empresariales",
       "short": "Integración de sistemas",
@@ -121,13 +179,20 @@
         "Monitorización y alertas de fallos",
         "Manuales operativos para los equipos de operaciones"
       ],
-      "technologies": ["REST & webhooks", "Node.js", "NestJS", "Python", "PostgreSQL", "n8n"],
+      "technologies": [
+        "REST & webhooks",
+        "Node.js",
+        "NestJS",
+        "Python",
+        "PostgreSQL",
+        "n8n"
+      ],
       "idealFor": "Organizaciones que conectan ERP, CRM, pagos y herramientas internas, o que necesitan unir sistemas heredados con plataformas modernas.",
       "engagement": "Por proyecto o alianza a largo plazo"
     },
     {
       "id": "process-automation",
-      "number": "05",
+      "number": "06",
       "icon": "Workflow",
       "title": "Automatización de procesos de negocio",
       "short": "Automatización de procesos",
@@ -151,13 +216,20 @@
         "Gestión de excepciones y pasos con intervención humana",
         "Formación del equipo y documentación"
       ],
-      "technologies": ["n8n", "Webhooks & APIs", "Node.js", "Python", "LLM APIs", "PostgreSQL"],
+      "technologies": [
+        "n8n",
+        "Webhooks & APIs",
+        "Node.js",
+        "Python",
+        "LLM APIs",
+        "PostgreSQL"
+      ],
       "idealFor": "Equipos de operaciones, finanzas y ventas que dedican horas a informes repetitivos, introducción de datos y aprobaciones.",
       "engagement": "Por proyecto"
     },
     {
       "id": "cloud-devops",
-      "number": "06",
+      "number": "07",
       "icon": "Cloud",
       "title": "Ingeniería cloud y DevOps",
       "short": "Cloud y DevOps",
@@ -182,13 +254,19 @@
         "Paneles de monitorización y alertas",
         "Plan de copias de seguridad y recuperación ante desastres"
       ],
-      "technologies": ["Docker & Compose", "CI/CD pipelines", "Linux / VPS", "PostgreSQL", "Redis"],
+      "technologies": [
+        "Docker & Compose",
+        "CI/CD pipelines",
+        "Linux / VPS",
+        "PostgreSQL",
+        "Redis"
+      ],
       "idealFor": "Equipos que pasan de despliegues manuales a pipelines automatizados, o que necesitan a alguien que se responsabilice de la fiabilidad de la infraestructura.",
       "engagement": "Por proyecto o soporte continuo"
     },
     {
       "id": "digital-product",
-      "number": "07",
+      "number": "08",
       "icon": "Layers",
       "title": "Ingeniería de producto digital y SaaS",
       "short": "Producto y SaaS",
@@ -212,13 +290,20 @@
         "Integración de facturación y suscripciones",
         "Documentación técnica para equipos futuros"
       ],
-      "technologies": ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Docker & Compose", "Figma"],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Docker & Compose",
+        "Figma"
+      ],
       "idealFor": "Fundadores y equipos de producto que necesitan un socio de ingeniería fiable desde el primer prototipo hasta una plataforma a escala.",
       "engagement": "Por proyecto o alianza a largo plazo"
     },
     {
       "id": "ui-ux",
-      "number": "08",
+      "number": "09",
       "icon": "Palette",
       "title": "Diseño UI/UX y de producto digital",
       "short": "Diseño UI/UX",
@@ -241,13 +326,19 @@
         "Sistema de diseño y biblioteca de componentes reutilizables",
         "Prototipos interactivos para una validación temprana"
       ],
-      "technologies": ["Figma", "Tailwind CSS", "React", "Next.js", "TypeScript"],
+      "technologies": [
+        "Figma",
+        "Tailwind CSS",
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
       "idealFor": "Equipos con un producto operativo que resulta torpe de usar, o con un producto nuevo que necesita una interfaz clara y creíble desde el primer día.",
       "engagement": "Por proyecto o equipo dedicado"
     },
     {
       "id": "qa-testing",
-      "number": "09",
+      "number": "10",
       "icon": "CheckCircle2",
       "title": "Pruebas de software y garantía de calidad",
       "short": "Pruebas y QA",
@@ -271,13 +362,18 @@
         "Informes de defectos con pasos para reproducirlos",
         "Valores de referencia y hallazgos de rendimiento"
       ],
-      "technologies": ["TypeScript", "Python", "CI/CD pipelines", "Docker & Compose"],
+      "technologies": [
+        "TypeScript",
+        "Python",
+        "CI/CD pipelines",
+        "Docker & Compose"
+      ],
       "idealFor": "Equipos que lanzan con rapidez y necesitan confianza en cada versión, o una revisión de calidad independiente antes del lanzamiento.",
       "engagement": "Por proyecto o equipo dedicado"
     },
     {
       "id": "iot-industrial",
-      "number": "10",
+      "number": "11",
       "icon": "Radio",
       "title": "Soluciones de software IoT e industrial",
       "short": "IoT e industrial",
@@ -301,7 +397,14 @@
         "Alertas por umbrales y anomalías",
         "Integración con los dispositivos y plataformas existentes"
       ],
-      "technologies": ["Python", "Node.js", "PostgreSQL", "Redis", "Docker & Compose", "Machine Learning"],
+      "technologies": [
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Docker & Compose",
+        "Machine Learning"
+      ],
       "idealFor": "Empresas industriales, energéticas y de equipamiento que desean visibilidad sobre sus activos conectados y una alerta temprana de fallos.",
       "engagement": "Por proyecto o alianza a largo plazo"
     }

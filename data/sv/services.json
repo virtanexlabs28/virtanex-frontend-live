@@ -1,7 +1,7 @@
 {
   "intro": {
     "kicker": "Tjänsteutbud",
-    "title": "Tio områden med teknisk spetskompetens",
+    "title": "Elva områden med teknisk spetskompetens",
     "description": "Från fristående SaaS-produkter till AI-pipelines och industriell telemetri: ett team täcker hela vägen från idé till produktion, och håller det igång efteråt."
   },
   "services": [
@@ -31,13 +31,57 @@
         "Automatiserad testsvit och CI-pipeline",
         "Dokumentation för driftsättning och överlämning"
       ],
-      "technologies": ["Next.js", "React", "TypeScript", "Node.js", "NestJS", "PostgreSQL"],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "NestJS",
+        "PostgreSQL"
+      ],
       "idealFor": "Organisationer som ersätter kalkylblad, äldre verktyg eller manuella processer med mjukvara anpassad efter hur de arbetar.",
       "engagement": "Projektbaserat eller dedikerat team"
     },
     {
-      "id": "ai-ml",
+      "id": "mobile-application",
       "number": "02",
+      "icon": "Smartphone",
+      "title": "Utveckling av mobilappar",
+      "short": "Mobilappar",
+      "summary": "Vi utformar och bygger mobilappar för iOS och Android som människor gillar att använda och som företag kan lita på.",
+      "overview": "En bra mobilapp känns enkel, snabb och pålitlig. Vi bygger native- och plattformsoberoende appar med ren arkitektur, kopplar dem till ditt backend och dina API:er och tar dem från första prototyp via release i apparnas butiker till löpande uppdateringar.",
+      "capabilities": [
+        "Plattformsoberoende appar för iOS och Android",
+        "Native utveckling för Android och iOS",
+        "UI- och UX-design för mobilappar",
+        "Integration med backend och REST-API:er",
+        "Inloggning och användarkonton",
+        "Pushnotiser",
+        "Offlineläge och datasynkronisering",
+        "Betalningar och köp i appen",
+        "Release i App Store och Google Play",
+        "Underhåll och uppdateringar av appen"
+      ],
+      "deliverables": [
+        "Testade iOS- och Android-byggen, redo för butikerna",
+        "Full äganderätt till källkoden",
+        "Dokumentation av API och arkitektur",
+        "Stöd vid release i App Store och Google Play"
+      ],
+      "technologies": [
+        "Flutter",
+        "React Native",
+        "Kotlin",
+        "Swift",
+        "Firebase",
+        "TypeScript"
+      ],
+      "idealFor": "Företag och startups som vill nå kunder eller medarbetare i mobilen, från en första produktlansering till en kompletterande app för ett befintligt system.",
+      "engagement": "Projektbaserat eller dedikerat team"
+    },
+    {
+      "id": "ai-ml",
+      "number": "03",
       "icon": "Cpu",
       "title": "Artificiell intelligens och maskininlärning",
       "short": "AI och maskininlärning",
@@ -61,13 +105,20 @@
         "Dokumentation av prompts, informationsåtervinning och skyddsräcken",
         "Användningsövervakning och kostnadskontroller"
       ],
-      "technologies": ["LLM APIs", "RAG pipelines", "Python", "Vector databases", "Node.js", "PostgreSQL"],
+      "technologies": [
+        "LLM APIs",
+        "RAG pipelines",
+        "Python",
+        "Vector databases",
+        "Node.js",
+        "PostgreSQL"
+      ],
       "idealFor": "Team som vill lägga till assistenter, dokumentförståelse eller prediktion i en produkt eller intern process utan att starta ett forskningsprojekt.",
       "engagement": "Projektbaserat eller teknisk rådgivning"
     },
     {
       "id": "data-engineering",
-      "number": "03",
+      "number": "04",
       "icon": "Database",
       "title": "Datateknik och analys",
       "short": "Data och analys",
@@ -91,13 +142,20 @@
         "Dashboards och schemalagda rapporter",
         "Datakvalitetskontroller och varningar"
       ],
-      "technologies": ["Python", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Docker"],
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker"
+      ],
       "idealFor": "Företag vars data finns i många system och som behöver tillförlitlig rapportering, analys eller en AI-redo grund.",
       "engagement": "Projektbaserat"
     },
     {
       "id": "system-integration",
-      "number": "04",
+      "number": "05",
       "icon": "GitMerge",
       "title": "Integration av företagssystem",
       "short": "Systemintegration",
@@ -121,13 +179,20 @@
         "Övervakning och felvarningar",
         "Driftinstruktioner för driftteam"
       ],
-      "technologies": ["REST & webhooks", "Node.js", "NestJS", "Python", "PostgreSQL", "n8n"],
+      "technologies": [
+        "REST & webhooks",
+        "Node.js",
+        "NestJS",
+        "Python",
+        "PostgreSQL",
+        "n8n"
+      ],
       "idealFor": "Organisationer som kopplar ihop ERP, CRM, betalningar och interna verktyg, eller överbryggar äldre system och moderna plattformar.",
       "engagement": "Projektbaserat eller långsiktigt partnerskap"
     },
     {
       "id": "process-automation",
-      "number": "05",
+      "number": "06",
       "icon": "Workflow",
       "title": "Automatisering av affärsprocesser",
       "short": "Processautomatisering",
@@ -151,13 +216,20 @@
         "Undantagshantering och steg med människan i loopen",
         "Utbildning och dokumentation för teamet"
       ],
-      "technologies": ["n8n", "Webhooks & APIs", "Node.js", "Python", "LLM APIs", "PostgreSQL"],
+      "technologies": [
+        "n8n",
+        "Webhooks & APIs",
+        "Node.js",
+        "Python",
+        "LLM APIs",
+        "PostgreSQL"
+      ],
       "idealFor": "Drift-, ekonomi- och säljteam som lägger timmar på repetitiv rapportering, datainmatning och godkännanden.",
       "engagement": "Projektbaserat"
     },
     {
       "id": "cloud-devops",
-      "number": "06",
+      "number": "07",
       "icon": "Cloud",
       "title": "Moln- och DevOps-teknik",
       "short": "Moln och DevOps",
@@ -182,13 +254,19 @@
         "Övervakningsdashboards och varningar",
         "Plan för säkerhetskopiering och katastrofåterställning"
       ],
-      "technologies": ["Docker & Compose", "CI/CD pipelines", "Linux / VPS", "PostgreSQL", "Redis"],
+      "technologies": [
+        "Docker & Compose",
+        "CI/CD pipelines",
+        "Linux / VPS",
+        "PostgreSQL",
+        "Redis"
+      ],
       "idealFor": "Team som går från manuella driftsättningar till automatiserade pipelines, eller behöver någon som tar ansvar för infrastrukturens tillförlitlighet.",
       "engagement": "Projektbaserat eller löpande support"
     },
     {
       "id": "digital-product",
-      "number": "07",
+      "number": "08",
       "icon": "Layers",
       "title": "Utveckling av digitala produkter och SaaS",
       "short": "Produkt och SaaS",
@@ -212,13 +290,20 @@
         "Integration av fakturering och prenumerationer",
         "Teknisk dokumentation för framtida team"
       ],
-      "technologies": ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Docker & Compose", "Figma"],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Docker & Compose",
+        "Figma"
+      ],
       "idealFor": "Grundare och produktteam som behöver en pålitlig utvecklingspartner från första prototyp till skalad plattform.",
       "engagement": "Projektbaserat eller långsiktigt partnerskap"
     },
     {
       "id": "ui-ux",
-      "number": "08",
+      "number": "09",
       "icon": "Palette",
       "title": "UI/UX och design av digitala produkter",
       "short": "UI/UX-design",
@@ -241,13 +326,19 @@
         "Återanvändbart designsystem och komponentbibliotek",
         "Klickbara prototyper för tidig validering"
       ],
-      "technologies": ["Figma", "Tailwind CSS", "React", "Next.js", "TypeScript"],
+      "technologies": [
+        "Figma",
+        "Tailwind CSS",
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
       "idealFor": "Team med en fungerande produkt som känns otymplig, eller en ny produkt som behöver ett tydligt, trovärdigt gränssnitt från dag ett.",
       "engagement": "Projektbaserat eller dedikerat team"
     },
     {
       "id": "qa-testing",
-      "number": "09",
+      "number": "10",
       "icon": "CheckCircle2",
       "title": "Mjukvarutestning och kvalitetssäkring",
       "short": "Testning och QA",
@@ -271,13 +362,18 @@
         "Felrapporter med steg för att återskapa felen",
         "Prestandabaslinjer och resultat"
       ],
-      "technologies": ["TypeScript", "Python", "CI/CD pipelines", "Docker & Compose"],
+      "technologies": [
+        "TypeScript",
+        "Python",
+        "CI/CD pipelines",
+        "Docker & Compose"
+      ],
       "idealFor": "Team som levererar snabbt och behöver trygghet inför varje release, eller en oberoende kvalitetskontroll före lansering.",
       "engagement": "Projektbaserat eller dedikerat team"
     },
     {
       "id": "iot-industrial",
-      "number": "10",
+      "number": "11",
       "icon": "Radio",
       "title": "IoT och industriella mjukvarulösningar",
       "short": "IoT och industri",
@@ -301,7 +397,14 @@
         "Varningar baserade på tröskelvärden och avvikelser",
         "Integration med befintliga enheter och plattformar"
       ],
-      "technologies": ["Python", "Node.js", "PostgreSQL", "Redis", "Docker & Compose", "Machine Learning"],
+      "technologies": [
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Docker & Compose",
+        "Machine Learning"
+      ],
       "idealFor": "Tillverknings-, energi- och utrustningsföretag som vill ha insyn i uppkopplade tillgångar och tidig varning för fel.",
       "engagement": "Projektbaserat eller långsiktigt partnerskap"
     }

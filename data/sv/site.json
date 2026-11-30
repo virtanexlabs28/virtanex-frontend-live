@@ -88,7 +88,7 @@
   ],
   "stats": [
     {
-      "value": "10",
+      "value": "11",
       "label": "Tjänsteområden",
       "detail": "Från skräddarsydd mjukvara till industriell IoT"
     },
@@ -160,10 +160,10 @@
       "href": "/services",
       "kicker": "Vad vi gör",
       "title": "Tjänster utformade efter er verksamhet.",
-      "description": "Tio tekniska områden, ett team som tar ansvar. Från skräddarsydd mjukvara och AI till molninfrastruktur och industriell IoT.",
+      "description": "Elva tekniska områden, ett team som tar ansvar. Från skräddarsydd mjukvara och AI till molninfrastruktur och industriell IoT.",
       "image": "https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=75",
       "imageAlt": "Kollegor arbetar tillsammans vid en bärbar dator på ett ljust kontor",
-      "blurb": "Tio områden, från skräddarsydd mjukvara till industriell IoT.",
+      "blurb": "Elva områden, från skräddarsydd mjukvara till industriell IoT.",
       "metaTitle": "Tjänster",
       "metaDescription": "Skräddarsydd mjukvara, AI, datateknik, integration, automatisering, moln, produktutveckling, design, kvalitetssäkring och IoT, levererat av ett team som tar helhetsansvar."
     },

@@ -88,7 +88,7 @@
   ],
   "stats": [
     {
-      "value": "10",
+      "value": "11",
       "label": "Leistungsbereiche",
       "detail": "Von Individualsoftware bis Industrial IoT"
     },
@@ -160,10 +160,10 @@
       "href": "/services",
       "kicker": "Was wir tun",
       "title": "Leistungen, die auf Ihr Unternehmen zugeschnitten sind.",
-      "description": "Zehn Engineering-Disziplinen, ein verantwortliches Team. Von Individualsoftware und KI bis zu Cloud-Infrastruktur und Industrial IoT.",
+      "description": "Elf Engineering-Disziplinen, ein verantwortliches Team. Von Individualsoftware und KI bis zu Cloud-Infrastruktur und Industrial IoT.",
       "image": "https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=75",
       "imageAlt": "Kolleginnen und Kollegen arbeiten in einem hellen Büro gemeinsam an einem Laptop",
-      "blurb": "Zehn Disziplinen von Individualsoftware bis Industrial IoT.",
+      "blurb": "Elf Disziplinen von Individualsoftware bis Industrial IoT.",
       "metaTitle": "Leistungen",
       "metaDescription": "Individualsoftware, KI, Data Engineering, Integration, Automatisierung, Cloud, Produktentwicklung, Design, QA und IoT – umgesetzt von einem verantwortlichen Team."
     },

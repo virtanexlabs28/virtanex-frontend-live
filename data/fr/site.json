@@ -88,7 +88,7 @@
   ],
   "stats": [
     {
-      "value": "10",
+      "value": "11",
       "label": "Disciplines de service",
       "detail": "Du logiciel sur mesure à l'IoT industriel"
     },
@@ -160,10 +160,10 @@
       "href": "/services",
       "kicker": "Ce que nous faisons",
       "title": "Des services pensés autour de votre activité.",
-      "description": "Dix disciplines d'ingénierie, une seule équipe responsable. Du logiciel sur mesure et de l'IA à l'infrastructure cloud et à l'IoT industriel.",
+      "description": "Onze disciplines d'ingénierie, une seule équipe responsable. Du logiciel sur mesure et de l'IA à l'infrastructure cloud et à l'IoT industriel.",
       "image": "https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=75",
       "imageAlt": "Des collègues travaillent ensemble autour d'un ordinateur portable dans un bureau lumineux",
-      "blurb": "Dix disciplines, du logiciel sur mesure à l'IoT industriel.",
+      "blurb": "Onze disciplines, du logiciel sur mesure à l'IoT industriel.",
       "metaTitle": "Services",
       "metaDescription": "Logiciel sur mesure, IA, ingénierie des données, intégration, automatisation, cloud, produit, design, QA et IoT, livrés par une seule équipe responsable."
     },

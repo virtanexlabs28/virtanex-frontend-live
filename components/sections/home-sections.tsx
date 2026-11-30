@@ -22,7 +22,7 @@ function TextLink({ href, children }: { href: string; children: React.ReactNode 
   );
 }
 
-/** All ten services as icon cards, each with a one-line summary. */
+/** Every service as an icon card, each with a one-line summary. */
 export function ServicesOverview() {
   const { home, services } = useContent();
   const c = home.services;
@@ -31,11 +31,11 @@ export function ServicesOverview() {
       <Reveal>
         <SectionHeader kicker={c.kicker} title={c.title} description={c.description} />
       </Reveal>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {services.map((s, i) => {
           const Icon = getIcon(s.icon);
           return (
-            <Reveal key={s.id} delay={(i % 5) * 60}>
+            <Reveal key={s.id} delay={(i % 4) * 60}>
               <Link
                 href="/services"
                 className="group block h-full rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-ring"

@@ -1,7 +1,7 @@
 {
   "intro": {
     "kicker": "Catalogue de services",
-    "title": "Dix disciplines d'excellence technique",
+    "title": "Onze disciplines d'excellence technique",
     "description": "Des produits SaaS autonomes aux pipelines d'IA et à la télémétrie industrielle, une seule équipe couvre tout le chemin de l'idée à la production, et assure ensuite la continuité."
   },
   "services": [
@@ -43,8 +43,45 @@
       "engagement": "Au forfait ou équipe dédiée"
     },
     {
-      "id": "ai-ml",
+      "id": "mobile-application",
       "number": "02",
+      "icon": "Smartphone",
+      "title": "Développement d'applications mobiles",
+      "short": "Applications mobiles",
+      "summary": "Nous concevons et développons des applications mobiles pour iOS et Android, agréables à utiliser et sur lesquelles les entreprises peuvent compter.",
+      "overview": "Une bonne application mobile paraît simple, rapide et fiable. Nous développons des applications natives et multiplateformes avec une architecture propre, nous les connectons à votre backend et à vos API, et nous les accompagnons du premier prototype à la publication sur les stores, puis aux mises à jour.",
+      "capabilities": [
+        "Applications multiplateformes pour iOS et Android",
+        "Développement natif Android et iOS",
+        "Design UI et UX d'applications mobiles",
+        "Intégration du backend et d'API REST",
+        "Authentification et comptes utilisateurs",
+        "Notifications push",
+        "Mode hors ligne et synchronisation des données",
+        "Paiements et achats intégrés",
+        "Publication sur l'App Store et Google Play",
+        "Maintenance et mises à jour de l'application"
+      ],
+      "deliverables": [
+        "Versions iOS et Android testées, prêtes pour les stores",
+        "Propriété complète du code source",
+        "Documentation de l'API et de l'architecture",
+        "Accompagnement à la publication sur l'App Store et Google Play"
+      ],
+      "technologies": [
+        "Flutter",
+        "React Native",
+        "Kotlin",
+        "Swift",
+        "Firebase",
+        "TypeScript"
+      ],
+      "idealFor": "Entreprises et startups qui veulent toucher leurs clients ou leurs équipes sur mobile, du lancement d'un premier produit à l'application compagnon d'un système existant.",
+      "engagement": "Au forfait ou équipe dédiée"
+    },
+    {
+      "id": "ai-ml",
+      "number": "03",
       "icon": "Cpu",
       "title": "Intelligence artificielle et apprentissage automatique",
       "short": "IA et apprentissage automatique",
@@ -81,7 +118,7 @@
     },
     {
       "id": "data-engineering",
-      "number": "03",
+      "number": "04",
       "icon": "Database",
       "title": "Ingénierie des données et analytique",
       "short": "Données et analytique",
@@ -118,7 +155,7 @@
     },
     {
       "id": "system-integration",
-      "number": "04",
+      "number": "05",
       "icon": "GitMerge",
       "title": "Intégration de systèmes d'entreprise",
       "short": "Intégration de systèmes",
@@ -155,7 +192,7 @@
     },
     {
       "id": "process-automation",
-      "number": "05",
+      "number": "06",
       "icon": "Workflow",
       "title": "Automatisation des processus métier",
       "short": "Automatisation de processus",
@@ -192,7 +229,7 @@
     },
     {
       "id": "cloud-devops",
-      "number": "06",
+      "number": "07",
       "icon": "Cloud",
       "title": "Ingénierie cloud et DevOps",
       "short": "Cloud et DevOps",
@@ -229,7 +266,7 @@
     },
     {
       "id": "digital-product",
-      "number": "07",
+      "number": "08",
       "icon": "Layers",
       "title": "Ingénierie de produits numériques et SaaS",
       "short": "Produit et SaaS",
@@ -266,7 +303,7 @@
     },
     {
       "id": "ui-ux",
-      "number": "08",
+      "number": "09",
       "icon": "Palette",
       "title": "Design UI/UX et de produits numériques",
       "short": "Design UI/UX",
@@ -301,7 +338,7 @@
     },
     {
       "id": "qa-testing",
-      "number": "09",
+      "number": "10",
       "icon": "CheckCircle2",
       "title": "Tests logiciels et assurance qualité",
       "short": "Tests et QA",
@@ -336,7 +373,7 @@
     },
     {
       "id": "iot-industrial",
-      "number": "10",
+      "number": "11",
       "icon": "Radio",
       "title": "Solutions logicielles IoT et industrielles",
       "short": "IoT et industrie",

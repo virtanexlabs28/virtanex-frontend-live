@@ -88,7 +88,7 @@
   ],
   "stats": [
     {
-      "value": "10",
+      "value": "11",
       "label": "Disciplinas de servicio",
       "detail": "Del software a medida al IoT industrial"
     },
@@ -160,10 +160,10 @@
       "href": "/services",
       "kicker": "Qué hacemos",
       "title": "Servicios diseñados en torno a su negocio.",
-      "description": "Diez disciplinas de ingeniería, un único equipo responsable. Del software a medida y la IA a la infraestructura cloud y el IoT industrial.",
+      "description": "Once disciplinas de ingeniería, un único equipo responsable. Del software a medida y la IA a la infraestructura cloud y el IoT industrial.",
       "image": "https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=75",
       "imageAlt": "Compañeros trabajan juntos con un portátil en una oficina luminosa",
-      "blurb": "Diez disciplinas, del software a medida al IoT industrial.",
+      "blurb": "Once disciplinas, del software a medida al IoT industrial.",
       "metaTitle": "Servicios",
       "metaDescription": "Software a medida, IA, ingeniería de datos, integración, automatización, cloud, producto, diseño, QA e IoT, entregados por un único equipo responsable."
     },

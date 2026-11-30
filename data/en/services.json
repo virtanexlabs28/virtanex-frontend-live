@@ -1,7 +1,7 @@
 {
   "intro": {
     "kicker": "Service Catalog",
-    "title": "Ten Disciplines of Technical Excellence",
+    "title": "Eleven Disciplines of Technical Excellence",
     "description": "From standalone SaaS products to AI pipelines and industrial telemetry, one team covers the full path from idea to production, and keeps it running afterwards."
   },
   "services": [
@@ -31,13 +31,57 @@
         "Automated test suite and CI pipeline",
         "Deployment and handover documentation"
       ],
-      "technologies": ["Next.js", "React", "TypeScript", "Node.js", "NestJS", "PostgreSQL"],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "NestJS",
+        "PostgreSQL"
+      ],
       "idealFor": "Organizations replacing spreadsheets, legacy tools, or manual processes with software tailored to how they operate.",
       "engagement": "Project-based or dedicated team"
     },
     {
-      "id": "ai-ml",
+      "id": "mobile-application",
       "number": "02",
+      "icon": "Smartphone",
+      "title": "Mobile Application Development",
+      "short": "Mobile Apps",
+      "summary": "We design and build mobile applications for iOS and Android that people enjoy using and businesses can rely on.",
+      "overview": "A good mobile app feels simple, fast, and trustworthy. We build native and cross-platform apps with clean architecture, connect them to your backend and APIs, and take them from first prototype through store release and ongoing updates.",
+      "capabilities": [
+        "Cross-platform apps for iOS and Android",
+        "Native Android and iOS development",
+        "Mobile app UI and UX design",
+        "Backend and REST API integration",
+        "Authentication and user accounts",
+        "Push notifications",
+        "Offline mode and data sync",
+        "Payments and in-app purchases",
+        "App Store and Google Play release",
+        "App maintenance and updates"
+      ],
+      "deliverables": [
+        "Tested iOS and Android builds, ready for the stores",
+        "Full source code ownership",
+        "API and architecture documentation",
+        "Release support for the App Store and Google Play"
+      ],
+      "technologies": [
+        "Flutter",
+        "React Native",
+        "Kotlin",
+        "Swift",
+        "Firebase",
+        "TypeScript"
+      ],
+      "idealFor": "Businesses and startups that want to reach customers or staff on their phones, from a first product launch to a companion app for an existing system.",
+      "engagement": "Project-based or dedicated team"
+    },
+    {
+      "id": "ai-ml",
+      "number": "03",
       "icon": "Cpu",
       "title": "Artificial Intelligence & Machine Learning",
       "short": "AI & Machine Learning",
@@ -61,13 +105,20 @@
         "Prompt, retrieval, and guardrail documentation",
         "Usage monitoring and cost controls"
       ],
-      "technologies": ["LLM APIs", "RAG pipelines", "Python", "Vector databases", "Node.js", "PostgreSQL"],
+      "technologies": [
+        "LLM APIs",
+        "RAG pipelines",
+        "Python",
+        "Vector databases",
+        "Node.js",
+        "PostgreSQL"
+      ],
       "idealFor": "Teams that want to add assistants, document understanding, or prediction to a product or internal process without a research project.",
       "engagement": "Project-based or technical consulting"
     },
     {
       "id": "data-engineering",
-      "number": "03",
+      "number": "04",
       "icon": "Database",
       "title": "Data Engineering & Analytics",
       "short": "Data & Analytics",
@@ -91,13 +142,20 @@
         "Dashboards and scheduled reports",
         "Data quality checks and alerting"
       ],
-      "technologies": ["Python", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Docker"],
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker"
+      ],
       "idealFor": "Companies whose data lives in many systems and who need dependable reporting, analytics, or an AI-ready foundation.",
       "engagement": "Project-based"
     },
     {
       "id": "system-integration",
-      "number": "04",
+      "number": "05",
       "icon": "GitMerge",
       "title": "Enterprise System Integration",
       "short": "System Integration",
@@ -121,13 +179,20 @@
         "Monitoring and failure alerts",
         "Runbooks for operations teams"
       ],
-      "technologies": ["REST & webhooks", "Node.js", "NestJS", "Python", "PostgreSQL", "n8n"],
+      "technologies": [
+        "REST & webhooks",
+        "Node.js",
+        "NestJS",
+        "Python",
+        "PostgreSQL",
+        "n8n"
+      ],
       "idealFor": "Organizations connecting ERP, CRM, payments, and internal tools, or bridging legacy systems with modern platforms.",
       "engagement": "Project-based or long-term partnership"
     },
     {
       "id": "process-automation",
-      "number": "05",
+      "number": "06",
       "icon": "Workflow",
       "title": "Business Process Automation",
       "short": "Process Automation",
@@ -151,13 +216,20 @@
         "Exception handling and human-in-the-loop steps",
         "Team training and documentation"
       ],
-      "technologies": ["n8n", "Webhooks & APIs", "Node.js", "Python", "LLM APIs", "PostgreSQL"],
+      "technologies": [
+        "n8n",
+        "Webhooks & APIs",
+        "Node.js",
+        "Python",
+        "LLM APIs",
+        "PostgreSQL"
+      ],
       "idealFor": "Operations, finance, and sales teams spending hours on repetitive reporting, data entry, and approvals.",
       "engagement": "Project-based"
     },
     {
       "id": "cloud-devops",
-      "number": "06",
+      "number": "07",
       "icon": "Cloud",
       "title": "Cloud & DevOps Engineering",
       "short": "Cloud & DevOps",
@@ -182,13 +254,19 @@
         "Monitoring dashboards and alerting",
         "Backup and disaster recovery plan"
       ],
-      "technologies": ["Docker & Compose", "CI/CD pipelines", "Linux / VPS", "PostgreSQL", "Redis"],
+      "technologies": [
+        "Docker & Compose",
+        "CI/CD pipelines",
+        "Linux / VPS",
+        "PostgreSQL",
+        "Redis"
+      ],
       "idealFor": "Teams moving from manual deployments to automated pipelines, or needing someone to own infrastructure reliability.",
       "engagement": "Project-based or ongoing support"
     },
     {
       "id": "digital-product",
-      "number": "07",
+      "number": "08",
       "icon": "Layers",
       "title": "Digital Product & SaaS Engineering",
       "short": "Product & SaaS",
@@ -212,13 +290,20 @@
         "Billing and subscription integration",
         "Technical documentation for future teams"
       ],
-      "technologies": ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Docker & Compose", "Figma"],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Docker & Compose",
+        "Figma"
+      ],
       "idealFor": "Founders and product teams who need a dependable engineering partner from first prototype to scaled platform.",
       "engagement": "Project-based or long-term partnership"
     },
     {
       "id": "ui-ux",
-      "number": "08",
+      "number": "09",
       "icon": "Palette",
       "title": "UI/UX & Digital Product Design",
       "short": "UI/UX Design",
@@ -241,13 +326,19 @@
         "Reusable design system and component library",
         "Clickable prototypes for early validation"
       ],
-      "technologies": ["Figma", "Tailwind CSS", "React", "Next.js", "TypeScript"],
+      "technologies": [
+        "Figma",
+        "Tailwind CSS",
+        "React",
+        "Next.js",
+        "TypeScript"
+      ],
       "idealFor": "Teams with a working product that feels clunky, or a new product that needs a clear, credible interface from day one.",
       "engagement": "Project-based or dedicated team"
     },
     {
       "id": "qa-testing",
-      "number": "09",
+      "number": "10",
       "icon": "CheckCircle2",
       "title": "Software Testing & Quality Assurance",
       "short": "Testing & QA",
@@ -271,13 +362,18 @@
         "Defect reports with reproduction steps",
         "Performance baselines and findings"
       ],
-      "technologies": ["TypeScript", "Python", "CI/CD pipelines", "Docker & Compose"],
+      "technologies": [
+        "TypeScript",
+        "Python",
+        "CI/CD pipelines",
+        "Docker & Compose"
+      ],
       "idealFor": "Teams shipping fast who need confidence in every release, or an independent quality check before launch.",
       "engagement": "Project-based or dedicated team"
     },
     {
       "id": "iot-industrial",
-      "number": "10",
+      "number": "11",
       "icon": "Radio",
       "title": "IoT & Industrial Software Solutions",
       "short": "IoT & Industrial",
@@ -301,7 +397,14 @@
         "Threshold and anomaly alerting",
         "Integration with existing devices and platforms"
       ],
-      "technologies": ["Python", "Node.js", "PostgreSQL", "Redis", "Docker & Compose", "Machine Learning"],
+      "technologies": [
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Docker & Compose",
+        "Machine Learning"
+      ],
       "idealFor": "Manufacturing, energy, and equipment businesses that want visibility into connected assets and early warning of failures.",
       "engagement": "Project-based or long-term partnership"
     }
