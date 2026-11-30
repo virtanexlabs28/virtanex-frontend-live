@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowRight, ArrowUpRight, CheckCircle2, Clock, Info } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CheckCircle2, Clock } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -10,21 +10,13 @@ import { Reveal } from '@/components/Reveal';
 import { getIcon } from '@/lib/icons';
 import { Section, SectionHeader } from './section';
 
-/** Clear, up-front note that the internships are unpaid, plus what interns get. */
+/** What interns get. The pay terms are stated on each role's own page, not here. */
 export function CareersPerks() {
   const { careers } = useContent();
-  const { notice, perks } = careers;
+  const { perks } = careers;
 
   return (
     <Section id="perks" divider={false}>
-      <div className="mb-14 flex items-start gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-6 sm:p-8">
-        <Info className="mt-1 size-5 shrink-0 text-accent" aria-hidden="true" />
-        <div>
-          <h2 className="font-fraunces text-xl font-normal sm:text-2xl">{notice.title}</h2>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-foreground/80 sm:text-base">{notice.body}</p>
-        </div>
-      </div>
-
       <SectionHeader kicker={perks.kicker} title={perks.title} />
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {perks.items.map((p, i) => (
@@ -69,14 +61,9 @@ export function CareersRoles() {
                   <span className="flex size-12 items-center justify-center rounded-full border border-accent/30 bg-accent/10 text-accent">
                     <Icon className="size-6" aria-hidden="true" />
                   </span>
-                  <div className="flex flex-wrap justify-end gap-2">
-                    <Badge variant="outline" className="rounded-full border-accent/40 bg-accent/10 font-normal text-foreground/80">
-                      {t.remote}
-                    </Badge>
-                    <Badge variant="outline" className="rounded-full border-border font-normal text-foreground/70">
-                      {t.unpaid}
-                    </Badge>
-                  </div>
+                  <Badge variant="outline" className="rounded-full border-accent/40 bg-accent/10 font-normal text-foreground/80">
+                    {t.remote}
+                  </Badge>
                 </div>
                 <h3 className="font-fraunces text-2xl font-normal">{role.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-foreground/70 sm:text-base">{role.summary}</p>

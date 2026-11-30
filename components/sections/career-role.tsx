@@ -72,9 +72,6 @@ export function CareerRole({ id }: { id: string }) {
             <Badge variant="outline" className="rounded-full border-accent/50 bg-accent/15 font-normal text-foreground">
               {t.remote}
             </Badge>
-            <Badge variant="outline" className="rounded-full border-foreground/30 bg-background/40 font-normal text-foreground">
-              {t.unpaid}
-            </Badge>
           </div>
           <h1 className="max-w-4xl font-fraunces text-4xl font-normal leading-[1.05] tracking-tight text-foreground sm:text-5xl md:text-6xl">
             {role.title}
