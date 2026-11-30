@@ -44,6 +44,12 @@
     "title": "Les questions que l'on nous pose le plus.",
     "cta": "Lire toutes les questions"
   },
+  "careers": {
+    "kicker": "Nous recrutons",
+    "title": "Rejoignez-nous en tant que stagiaire.",
+    "description": "Quatre stages non rémunérés pour étudiants et jeunes diplômés : full-stack, mobile, design UI/UX et réseaux sociaux. Tous les postes se font entièrement à distance, à raison de 40 heures par semaine.",
+    "cta": "Voir les postes ouverts"
+  },
   "cta": {
     "kicker": "Parlons-en",
     "title": "Un projet en tête ?",

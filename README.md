@@ -119,6 +119,14 @@ To add an article: copy a post object in `data/en/blog.json`, give it a new `id`
 `items` bullets). Add the translated version to each language folder, then run `bun run i18n:check`.
 Reading time is calculated automatically. Newest articles are listed first.
 
+## Careers
+
+The Careers page (`/<language>/careers`) lists the open internship positions from `data/<language>/careers.json`.
+Each role has an `applyUrl` that opens its Google Form in a new tab; the same URLs must be used in every language
+file (`bun run i18n:check` enforces it). To open or close a position, add or remove an entry in `roles` in every
+language. A "We're hiring" strip on the home page links to the page. If you change what the application forms
+collect, update the applications items in the privacy policy (`data/<language>/privacy.json`).
+
 ## Finnish time zone
 
 The site works on Finnish time (`Europe/Helsinki`, which is EET in winter and EEST in summer):

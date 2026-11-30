@@ -78,6 +78,10 @@
       "href": "/blog"
     },
     {
+      "label": "Empleo",
+      "href": "/careers"
+    },
+    {
       "label": "Contacto",
       "href": "/contact"
     }
@@ -228,6 +232,17 @@
       "blurb": "Notas sobre las decisiones que hay detrás de nuestros proyectos de demostración.",
       "metaTitle": "Blog",
       "metaDescription": "Artículos breves de Virtanex Labs sobre las decisiones de diseño e ingeniería que hay detrás de nuestros proyectos de demostración."
+    },
+    "careers": {
+      "href": "/careers",
+      "kicker": "Empleo",
+      "title": "Aprenda creando cosas reales.",
+      "description": "Abrimos cuatro puestos de prácticas para estudiantes y recién graduados. Elija el puesto que mejor se adapte a usted y presente su solicitud con un formulario breve. Todos los puestos son totalmente remotos, con 40 horas semanales.",
+      "image": "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Un equipo pequeño trabajando junto en una mesa con portátiles",
+      "blurb": "Cuatro puestos de prácticas para estudiantes y recién graduados.",
+      "metaTitle": "Empleo",
+      "metaDescription": "Puestos de prácticas en Virtanex Labs: desarrollador full-stack, aplicaciones móviles, diseño UI/UX y community manager. Prácticas no remuneradas con proyectos reales y mentoría."
     }
   }
 }

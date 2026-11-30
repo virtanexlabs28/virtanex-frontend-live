@@ -44,6 +44,12 @@
     "title": "Las preguntas que más recibimos.",
     "cta": "Leer todas las preguntas"
   },
+  "careers": {
+    "kicker": "Estamos contratando",
+    "title": "Únase a nosotros como becario.",
+    "description": "Cuatro prácticas no remuneradas para estudiantes y recién graduados: full-stack, móvil, diseño UI/UX y redes sociales. Todos los puestos son totalmente remotos, con 40 horas semanales.",
+    "cta": "Ver puestos abiertos"
+  },
   "cta": {
     "kicker": "Hablemos",
     "title": "¿Tiene un proyecto en mente?",

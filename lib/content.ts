@@ -23,6 +23,7 @@ const FILES = [
   'insights',
   'home',
   'blog',
+  'careers',
   'privacy',
   'ui',
 ] as const;
@@ -38,6 +39,7 @@ type Raw = {
   insights: typeof import('@/data/en/insights.json');
   home: typeof import('@/data/en/home.json');
   blog: typeof import('@/data/en/blog.json');
+  careers: typeof import('@/data/en/careers.json');
   privacy: typeof import('@/data/en/privacy.json');
   ui: typeof import('@/data/en/ui.json');
 };
@@ -54,6 +56,7 @@ export interface Content {
   insights: Raw['insights'];
   home: Raw['home'];
   blog: Raw['blog'];
+  careers: Raw['careers'];
   privacy: Raw['privacy'];
   ui: Raw['ui'];
 }
@@ -106,6 +109,7 @@ export const getContent = cache(async (locale: Locale): Promise<Content> => {
     insights: raw.insights,
     home: raw.home,
     blog: raw.blog,
+    careers: raw.careers,
     privacy: raw.privacy,
     ui: raw.ui,
   };

@@ -44,6 +44,12 @@
     "title": "Kysymykset, joita kuulemme useimmin.",
     "cta": "Lue kaikki kysymykset"
   },
+  "careers": {
+    "kicker": "Haemme tekijöitä",
+    "title": "Tule meille harjoittelijaksi.",
+    "description": "Neljä palkatonta harjoittelupaikkaa opiskelijoille ja vastavalmistuneille: full-stack, mobiili, UI/UX-suunnittelu ja sosiaalinen media. Kaikki paikat tehdään täysin etänä, 40 tuntia viikossa.",
+    "cta": "Katso avoimet paikat"
+  },
   "cta": {
     "kicker": "Puhutaan",
     "title": "Onko mielessäsi projekti?",

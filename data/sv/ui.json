@@ -88,6 +88,10 @@
         "href": "/faq"
       },
       {
+        "label": "Karriär",
+        "href": "/careers"
+      },
+      {
         "label": "Kontakt",
         "href": "/contact"
       }
@@ -181,5 +185,29 @@
     "more": "Fler artiklar",
     "readMore": "Läs artikeln",
     "cta": "Vill ni prata om ert eget projekt?"
+  },
+  "careers": {
+    "unpaid": "Obetald praktik",
+    "remote": "Helt på distans",
+    "apply": "Sök den här rollen",
+    "doing": "Vad du kommer att göra",
+    "opens": "Öppnar ansökningsformuläret i en ny flik",
+    "privacy": "Din ansökan samlas in med Google Forms och används bara för rekrytering. Läs vår {link}.",
+    "privacyLink": "integritetspolicy",
+    "details": "Visa detaljer",
+    "back": "Tillbaka till alla tjänster",
+    "about": "Om rollen",
+    "learn": "Vad du kommer att lära dig",
+    "requirements": "Vad vi söker",
+    "bonus": "Meriterande",
+    "tools": "Verktyg och kunskaper",
+    "process": "Så går urvalet till",
+    "others": "Andra lediga tjänster",
+    "glance": "I korthet",
+    "location": "Plats",
+    "hours": "Arbetstid",
+    "hoursValue": "40 timmar per vecka",
+    "pay": "Ersättning",
+    "payValue": "Obetald"
   }
 }

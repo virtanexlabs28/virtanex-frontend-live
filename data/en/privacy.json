@@ -3,7 +3,7 @@
   "metaDescription": "How Virtanex Labs collects, uses, and protects personal data when you visit this website or contact us, in line with the EU General Data Protection Regulation (GDPR).",
   "kicker": "Legal",
   "title": "Privacy Policy",
-  "updated": "Last updated: 24 November 2026",
+  "updated": "Last updated: 30 November 2026",
   "intro": "This policy explains what personal data {company} collects through this website, why we collect it, how long we keep it, and the rights you have under the EU General Data Protection Regulation (GDPR, Regulation (EU) 2016/679) and the Finnish Data Protection Act. We keep data collection to the minimum needed to answer your messages and to run a secure website.",
   "tocLabel": "On this page",
   "sections": [
@@ -25,6 +25,7 @@
       "items": [
         "Project inquiry form: your name, email address, company (optional), the service and timeline you choose, and the message you write. We use it to answer your inquiry and to prepare a proposal. Legal basis: steps taken at your request before entering into a contract (Article 6(1)(b) GDPR) and our legitimate interest in replying to business inquiries (Article 6(1)(f)).",
         "Discovery call request: your name, email address, the topic and meeting window you choose, and optional notes. We use it to schedule and prepare the call. Legal basis: Article 6(1)(b) and Article 6(1)(f) GDPR.",
+        "Internship applications: the details you give in the application form, such as your name, email address, links to your portfolio or GitHub profile, and your answers. We use them to assess your application and to contact you. Legal basis: steps taken at your request before entering into an agreement (Article 6(1)(b) GDPR) and our legitimate interest in recruiting (Article 6(1)(f)).",
         "Email you send us directly: the address, content, and any attachments, used to correspond with you. Legal basis: Article 6(1)(b) or 6(1)(f) GDPR.",
         "Technical and security data: when you load a page or submit a form, our hosting infrastructure processes your IP address and request details (browser type, pages requested, time) in server logs, and the form limits repeated submissions per IP address using short-lived memory that is cleared within minutes. We use this to deliver the site, prevent abuse, and keep it secure. Legal basis: legitimate interest (Article 6(1)(f) GDPR).",
         "Language selection: the hosting network may derive your approximate country from your IP address so that we can show the site in a suitable language. We use it only for that moment and do not store it."
@@ -57,6 +58,7 @@
       ],
       "items": [
         "Email service: inquiries sent through the forms are delivered to our business mailbox, which is provided by Google (Gmail / Google Workspace).",
+        "Application forms: job applications are collected with Google Forms, so Google processes the details you submit on our behalf.",
         "Hosting and network infrastructure: the provider that serves this website and may process technical data such as IP addresses in server logs.",
         "Image delivery: some photographs on this site are loaded from the Unsplash image network (images.unsplash.com). Your browser connects to that service to fetch the images, so it can see your IP address and browser details. We do not send it any other data.",
         "Authorities, advisers, or courts, where we are legally required to disclose data or need to protect our legal rights."
@@ -79,6 +81,7 @@
       "items": [
         "Inquiries and call requests: for as long as needed to handle your request, and normally deleted within 24 months after our last contact if no contract results.",
         "If we start working together: project and contract records are kept for the duration of the engagement and afterwards for as long as the law requires (for example accounting records) or to defend legal claims.",
+        "Job applications: kept during the recruitment process and normally deleted within 12 months after it ends, or sooner if you ask us to.",
         "Server logs: kept for a short period, normally no longer than 30 days.",
         "Rate-limit data: held in memory for about 10 minutes and then discarded."
       ]

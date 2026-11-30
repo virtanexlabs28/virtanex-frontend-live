@@ -3,7 +3,7 @@
   "metaDescription": "Wie Virtanex Labs personenbezogene Daten erhebt, verwendet und schützt, wenn Sie diese Website besuchen oder uns kontaktieren, im Einklang mit der EU-Datenschutz-Grundverordnung (DSGVO).",
   "kicker": "Rechtliches",
   "title": "Datenschutzerklärung",
-  "updated": "Stand: 24. November 2026",
+  "updated": "Stand: 30. November 2026",
   "intro": "Diese Erklärung informiert darüber, welche personenbezogenen Daten {company} über diese Website erhebt, zu welchem Zweck wir sie erheben, wie lange wir sie speichern und welche Rechte Ihnen nach der EU-Datenschutz-Grundverordnung (DSGVO, Verordnung (EU) 2016/679) und dem finnischen Datenschutzgesetz zustehen. Wir beschränken die Datenerhebung auf das Maß, das erforderlich ist, um Ihre Nachrichten zu beantworten und eine sichere Website zu betreiben.",
   "tocLabel": "Auf dieser Seite",
   "sections": [
@@ -25,6 +25,7 @@
       "items": [
         "Projektanfrage-Formular: Ihr Name, Ihre E-Mail-Adresse, Ihr Unternehmen (optional), die von Ihnen gewählte Leistung und der gewählte Zeitrahmen sowie die von Ihnen verfasste Nachricht. Wir verwenden diese Daten, um Ihre Anfrage zu beantworten und ein Angebot vorzubereiten. Rechtsgrundlage: Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage hin (Art. 6 Abs. 1 lit. b DSGVO) sowie unser berechtigtes Interesse an der Beantwortung geschäftlicher Anfragen (Art. 6 Abs. 1 lit. f DSGVO).",
         "Anfrage für ein Erstgespräch: Ihr Name, Ihre E-Mail-Adresse, das von Ihnen gewählte Thema und Terminfenster sowie optionale Anmerkungen. Wir verwenden diese Daten, um das Gespräch zu vereinbaren und vorzubereiten. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und lit. f DSGVO.",
+        "Praktikumsbewerbungen: die Angaben, die Sie im Bewerbungsformular machen, etwa Ihr Name, Ihre E-Mail-Adresse, Links zu Ihrem Portfolio oder GitHub-Profil und Ihre Antworten. Wir verwenden diese Daten, um Ihre Bewerbung zu prüfen und Sie zu kontaktieren. Rechtsgrundlage: Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage hin (Art. 6 Abs. 1 lit. b DSGVO) sowie unser berechtigtes Interesse an der Personalgewinnung (Art. 6 Abs. 1 lit. f DSGVO).",
         "E-Mails, die Sie uns direkt senden: die Adresse, der Inhalt und etwaige Anhänge, die wir für den Schriftverkehr mit Ihnen verwenden. Rechtsgrundlage: Art. 6 Abs. 1 lit. b oder lit. f DSGVO.",
         "Technische und sicherheitsrelevante Daten: Wenn Sie eine Seite aufrufen oder ein Formular absenden, verarbeitet unsere Hosting-Infrastruktur Ihre IP-Adresse und Anfragedetails (Browsertyp, angeforderte Seiten, Zeitpunkt) in Server-Logdateien; zudem begrenzt das Formular wiederholte Übermittlungen pro IP-Adresse mithilfe eines kurzlebigen Speichers, der innerhalb weniger Minuten geleert wird. Wir nutzen diese Daten, um die Website bereitzustellen, Missbrauch zu verhindern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).",
         "Sprachauswahl: Das Hosting-Netzwerk kann aus Ihrer IP-Adresse Ihr ungefähres Herkunftsland ableiten, damit wir die Website in einer passenden Sprache anzeigen können. Wir verwenden diese Information nur für diesen Moment und speichern sie nicht."
@@ -57,6 +58,7 @@
       ],
       "items": [
         "E-Mail-Dienst: Über die Formulare gesendete Anfragen werden an unser Geschäftspostfach zugestellt, das von Google (Gmail / Google Workspace) bereitgestellt wird.",
+        "Bewerbungsformulare: Bewerbungen werden über Google Forms erfasst, sodass Google die von Ihnen übermittelten Angaben in unserem Auftrag verarbeitet.",
         "Hosting- und Netzwerkinfrastruktur: der Anbieter, der diese Website ausliefert und technische Daten wie IP-Adressen in Server-Logdateien verarbeiten kann.",
         "Bildauslieferung: Einige Fotografien auf dieser Website werden aus dem Bildnetzwerk von Unsplash (images.unsplash.com) geladen. Ihr Browser verbindet sich mit diesem Dienst, um die Bilder abzurufen; dadurch kann der Dienst Ihre IP-Adresse und Browserdaten einsehen. Weitere Daten übermitteln wir an ihn nicht.",
         "Behörden, Berater oder Gerichte, soweit wir gesetzlich zur Offenlegung von Daten verpflichtet sind oder unsere Rechte schützen müssen."
@@ -79,6 +81,7 @@
       "items": [
         "Anfragen und Gesprächsanfragen: so lange, wie es zur Bearbeitung Ihres Anliegens erforderlich ist; sie werden in der Regel 24 Monate nach unserem letzten Kontakt gelöscht, sofern kein Vertrag zustande kommt.",
         "Wenn wir zusammenarbeiten: Projekt- und Vertragsunterlagen werden für die Dauer der Zusammenarbeit und danach so lange aufbewahrt, wie es gesetzlich vorgeschrieben ist (zum Beispiel Buchhaltungsunterlagen) oder wie es zur Abwehr von Rechtsansprüchen erforderlich ist.",
+        "Bewerbungen: werden während des Bewerbungsverfahrens aufbewahrt und in der Regel innerhalb von 12 Monaten nach dessen Abschluss gelöscht, auf Ihren Wunsch auch früher.",
         "Server-Logdateien: werden für einen kurzen Zeitraum gespeichert, in der Regel nicht länger als 30 Tage.",
         "Daten zur Ratenbegrenzung: werden etwa 10 Minuten lang im Arbeitsspeicher gehalten und anschließend verworfen."
       ]

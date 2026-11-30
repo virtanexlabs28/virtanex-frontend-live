@@ -1,0 +1,251 @@
+{
+  "metaTitle": "Careers",
+  "metaDescription": "Internship positions at Virtanex Labs: full-stack developer, mobile application, UI/UX design, and social media manager. Unpaid internships with real projects and mentorship. All positions are fully remote, at 40 hours per week.",
+  "notice": {
+    "title": "Please note: these are unpaid internships",
+    "body": "The internships are unpaid. In return, you work on real projects, learn from a mentor, and build experience you can show. Interns who perform well may be considered for full-time opportunities with us. The work is fully remote and takes 40 hours per week, so you can join from anywhere."
+  },
+  "perks": {
+    "kicker": "What you get",
+    "title": "What an internship with us gives you",
+    "items": [
+      {
+        "title": "Real projects",
+        "desc": "You work on actual project work, not exercises made up for training."
+      },
+      {
+        "title": "A mentor",
+        "desc": "An experienced team member guides your work and gives you regular feedback."
+      },
+      {
+        "title": "Experience you can show",
+        "desc": "You finish with work you can put in a portfolio and talk about in interviews."
+      },
+      {
+        "title": "A path to full-time",
+        "desc": "Strong performers may be considered for full-time opportunities with us."
+      }
+    ]
+  },
+  "rolesIntro": {
+    "kicker": "Open positions",
+    "title": "Four internships, one for every kind of builder.",
+    "description": "Each role has its own short application form. Pick the one that fits you best."
+  },
+  "roles": [
+    {
+      "id": "full-stack-developer",
+      "icon": "Code2",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "A developer typing code on a laptop",
+      "title": "Full-Stack Developer Intern",
+      "summary": "Help build web applications across the frontend and the backend.",
+      "points": [
+        "Build and improve features in web applications",
+        "Work with APIs, databases, and modern web tools",
+        "Take part in code reviews and learn good engineering habits"
+      ],
+      "overview": "As a Full-Stack Developer Intern you work on real web applications, from the screen the user sees to the data behind it. You work with a mentor, take on well-scoped tasks, and see your work reviewed and shipped.",
+      "responsibilities": [
+        "Build and improve features in web applications, on both the frontend and the backend",
+        "Work with APIs and databases and connect them to the interface",
+        "Write clean, readable code and tests for what you build",
+        "Take part in code reviews and respond to feedback",
+        "Share short written updates on your progress"
+      ],
+      "learn": [
+        "How a real web project is planned, built, and released",
+        "Good habits: version control, code review, and documentation",
+        "How the frontend and the backend fit together",
+        "How to work with a team remotely"
+      ],
+      "requirements": [
+        "Studying a computer-related subject, or recently graduated",
+        "Basic knowledge of JavaScript or TypeScript and how the web works",
+        "Some experience building a small project, even a personal or class one",
+        "A GitHub profile where we can see your code",
+        "Curiosity and a willingness to ask questions",
+        "Able to commit 40 hours per week, working remotely"
+      ],
+      "bonus": [
+        "Experience with React or Next.js",
+        "Experience with Node.js and a database such as PostgreSQL or MongoDB",
+        "Comfort reading other people's code"
+      ],
+      "tools": [
+        "React / Next.js",
+        "Node.js / NestJS / Express",
+        "PostgreSQL / MySQL",
+        "MongoDB",
+        "Git and GitHub"
+      ],
+      "applyUrl": "https://forms.gle/L9nSkYcyJywGJxSS7"
+    },
+    {
+      "id": "mobile-application",
+      "icon": "Smartphone",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "A hand holding a phone showing an app dashboard",
+      "title": "Mobile Application Intern",
+      "summary": "Help build and improve mobile applications.",
+      "points": [
+        "Build screens and features for mobile apps",
+        "Connect apps to APIs and data",
+        "Test on real devices and fix what you find"
+      ],
+      "overview": "As a Mobile Application Intern you help build and improve apps that run on phones. You work on real screens and features, test them on real devices, and learn how a mobile app goes from an idea to a build people can install.",
+      "responsibilities": [
+        "Build screens and features for mobile apps",
+        "Connect the app to APIs and handle data",
+        "Test on real devices and fix the problems you find",
+        "Follow the design and keep the interface smooth and consistent",
+        "Take part in code reviews and share short progress updates"
+      ],
+      "learn": [
+        "How mobile apps are structured and built",
+        "How apps talk to servers and store data",
+        "How to test and debug on real devices",
+        "How to work with designers and backend developers"
+      ],
+      "requirements": [
+        "Studying a computer-related subject, or recently graduated",
+        "Basic knowledge of a mobile framework such as Flutter, React Native, Kotlin, or Swift",
+        "At least one small app or project you built, even a personal or class one",
+        "A GitHub profile where we can see your code",
+        "Curiosity and a willingness to ask questions",
+        "Able to commit 40 hours per week, working remotely"
+      ],
+      "bonus": [
+        "Experience with Firebase or REST APIs",
+        "An app or demo video you have published or recorded",
+        "Interest in app design and usability"
+      ],
+      "tools": [
+        "Flutter / Dart",
+        "React Native",
+        "Kotlin / Java (Android)",
+        "Swift (iOS)",
+        "Firebase / REST APIs"
+      ],
+      "applyUrl": "https://forms.gle/NhhBc77cZGoJXcbg6"
+    },
+    {
+      "id": "ui-ux-design",
+      "icon": "Palette",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Hand-drawn wireframe sketches of app screens",
+      "title": "UI/UX Design Intern",
+      "summary": "Help design interfaces that are clear and pleasant to use.",
+      "points": [
+        "Create wireframes, mockups, and prototypes",
+        "Help build and maintain a design system",
+        "Test designs with real users and improve them"
+      ],
+      "overview": "As a UI/UX Design Intern you help shape how our products look and feel. You turn ideas into wireframes and prototypes, test them with real people, and see your designs get built.",
+      "responsibilities": [
+        "Create wireframes, mockups, and interactive prototypes",
+        "Help build and maintain a design system so screens stay consistent",
+        "Test designs with real users and improve them based on what you learn",
+        "Work with developers so designs are built as intended",
+        "Present your work and take feedback on it"
+      ],
+      "learn": [
+        "How a design process runs, from research to finished screens",
+        "How to design within real constraints such as time and code",
+        "How to test designs and use what you find",
+        "How designers and developers work together"
+      ],
+      "requirements": [
+        "Studying design or a related subject, or recently graduated",
+        "A portfolio with a few projects (Behance, Figma, or Dribbble)",
+        "Working knowledge of Figma or a similar design tool",
+        "An understanding of basic usability and layout principles",
+        "Curiosity and a willingness to take feedback",
+        "Able to commit 40 hours per week, working remotely"
+      ],
+      "bonus": [
+        "Experience building a design system",
+        "Experience with user research or usability testing",
+        "A basic understanding of how frontend code works"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD / Sketch",
+        "Adobe Photoshop / Illustrator",
+        "Canva",
+        "Prototyping tools"
+      ],
+      "applyUrl": "https://forms.gle/UjUEnzZbLbKXhG7j9"
+    },
+    {
+      "id": "social-media-manager",
+      "icon": "Megaphone",
+      "image": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Hands scrolling a social media feed on a phone in front of a laptop",
+      "title": "Social Media Manager Intern",
+      "summary": "Help tell our story and grow our presence online.",
+      "points": [
+        "Plan and write posts for our social channels",
+        "Create simple visuals and short content",
+        "Track what works and suggest improvements"
+      ],
+      "overview": "As a Social Media Manager Intern you help us tell our story and reach the right people. You plan and write content, create simple visuals, and learn from what the numbers show.",
+      "responsibilities": [
+        "Plan and write posts for our social channels",
+        "Create simple visuals and short content",
+        "Reply to comments and messages in a friendly, professional way",
+        "Track what works and suggest improvements",
+        "Keep our tone and visuals consistent across channels"
+      ],
+      "learn": [
+        "How to plan a content calendar",
+        "How to write for different platforms and audiences",
+        "How to read basic performance numbers and act on them",
+        "How a small technology company communicates its work"
+      ],
+      "requirements": [
+        "Studying marketing, communication, or a related subject, or recently graduated",
+        "Good writing skills in English; other languages are a plus",
+        "Experience creating or managing content for a page or account, even a personal or student one",
+        "Familiarity with the main social platforms",
+        "Creativity, reliability, and attention to detail",
+        "Able to commit 40 hours per week, working remotely"
+      ],
+      "bonus": [
+        "Experience with Canva, CapCut, or similar tools",
+        "Basic photo or video editing",
+        "Interest in technology and software"
+      ],
+      "tools": [
+        "Facebook / Instagram",
+        "LinkedIn",
+        "TikTok / YouTube",
+        "Canva",
+        "CapCut / video editing tools"
+      ],
+      "applyUrl": "https://forms.gle/H2SgY89nVL5NAprF7"
+    }
+  ],
+  "apply": {
+    "kicker": "How to apply",
+    "title": "Four steps, no surprises",
+    "steps": [
+      {
+        "title": "Choose a role",
+        "desc": "Pick the position that fits you best."
+      },
+      {
+        "title": "Fill in the form",
+        "desc": "Each role has its own short form. Developers share a GitHub profile, and designers share a portfolio link."
+      },
+      {
+        "title": "We review it",
+        "desc": "Our team reads every application."
+      },
+      {
+        "title": "We reply",
+        "desc": "We contact shortlisted candidates by email."
+      }
+    ]
+  }
+}

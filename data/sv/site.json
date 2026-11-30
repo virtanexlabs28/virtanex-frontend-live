@@ -78,6 +78,10 @@
       "href": "/blog"
     },
     {
+      "label": "Karriär",
+      "href": "/careers"
+    },
+    {
       "label": "Kontakt",
       "href": "/contact"
     }
@@ -228,6 +232,17 @@
       "blurb": "Anteckningar om besluten bakom våra demoprojekt.",
       "metaTitle": "Blogg",
       "metaDescription": "Korta artiklar från Virtanex Labs om de design- och utvecklingsbeslut som ligger bakom våra demoprojekt."
+    },
+    "careers": {
+      "href": "/careers",
+      "kicker": "Karriär",
+      "title": "Lär dig genom att bygga riktiga saker.",
+      "description": "Vi öppnar fyra praktikplatser för studenter och nyutexaminerade. Välj den roll som passar dig och ansök med ett kort formulär. Alla tjänster är helt på distans, 40 timmar per vecka.",
+      "image": "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Ett litet team som arbetar tillsammans vid ett bord med bärbara datorer",
+      "blurb": "Fyra praktikplatser för studenter och nyutexaminerade.",
+      "metaTitle": "Karriär",
+      "metaDescription": "Praktikplatser hos Virtanex Labs: fullstackutvecklare, mobilapplikation, UI/UX-design och sociala medier. Obetalda praktikplatser med riktiga projekt och handledning."
     }
   }
 }

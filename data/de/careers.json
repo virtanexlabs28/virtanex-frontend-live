@@ -1,0 +1,251 @@
+{
+  "metaTitle": "Karriere",
+  "metaDescription": "Praktikumsstellen bei Virtanex Labs: Full-Stack-Entwicklung, mobile Anwendungen, UI/UX-Design und Social-Media-Management. Unbezahlte Praktika mit echten Projekten und Mentoring. Alle Stellen sind vollständig remote, mit 40 Stunden pro Woche.",
+  "notice": {
+    "title": "Bitte beachten Sie: Diese Praktika sind unbezahlt",
+    "body": "Die Praktika werden nicht vergütet. Im Gegenzug arbeiten Sie an echten Projekten, lernen von einer Mentorin oder einem Mentor und sammeln Erfahrung, die Sie vorzeigen können. Praktikantinnen und Praktikanten mit guten Leistungen können wir für eine Festanstellung in Betracht ziehen. Die Arbeit findet vollständig remote statt und umfasst 40 Stunden pro Woche, Sie können also von überall aus mitmachen."
+  },
+  "perks": {
+    "kicker": "Was Sie bekommen",
+    "title": "Was Ihnen ein Praktikum bei uns bietet",
+    "items": [
+      {
+        "title": "Echte Projekte",
+        "desc": "Sie arbeiten an tatsächlichen Projekten, nicht an ausgedachten Übungsaufgaben."
+      },
+      {
+        "title": "Ein Mentor",
+        "desc": "Ein erfahrenes Teammitglied begleitet Ihre Arbeit und gibt Ihnen regelmäßig Feedback."
+      },
+      {
+        "title": "Erfahrung zum Vorzeigen",
+        "desc": "Am Ende haben Sie Arbeitsproben für Ihr Portfolio und für Vorstellungsgespräche."
+      },
+      {
+        "title": "Ein Weg in die Festanstellung",
+        "desc": "Mit starken Leistungen können wir Sie für eine Festanstellung bei uns in Betracht ziehen."
+      }
+    ]
+  },
+  "rolesIntro": {
+    "kicker": "Offene Stellen",
+    "title": "Vier Praktika, für jede Art von Entwickler und Gestalter etwas dabei.",
+    "description": "Jede Stelle hat ein eigenes, kurzes Bewerbungsformular. Wählen Sie die Stelle, die am besten zu Ihnen passt."
+  },
+  "roles": [
+    {
+      "id": "full-stack-developer",
+      "icon": "Code2",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Ein Entwickler schreibt Code auf einem Laptop",
+      "title": "Praktikum Full-Stack-Entwicklung",
+      "summary": "Helfen Sie mit, Webanwendungen im Frontend und im Backend zu entwickeln.",
+      "points": [
+        "Funktionen in Webanwendungen entwickeln und verbessern",
+        "Mit APIs, Datenbanken und modernen Web-Werkzeugen arbeiten",
+        "An Code-Reviews teilnehmen und gute Entwicklungspraxis lernen"
+      ],
+      "overview": "Im Praktikum Full-Stack-Entwicklung arbeiten Sie an echten Webanwendungen, vom Bildschirm, den die Nutzerin oder der Nutzer sieht, bis zu den Daten dahinter. Sie arbeiten mit einer Mentorin oder einem Mentor, übernehmen klar abgegrenzte Aufgaben und erleben, wie Ihre Arbeit geprüft und veröffentlicht wird.",
+      "responsibilities": [
+        "Funktionen in Webanwendungen entwickeln und verbessern, im Frontend ebenso wie im Backend",
+        "Mit APIs und Datenbanken arbeiten und sie mit der Benutzeroberfläche verbinden",
+        "Sauberen, gut lesbaren Code und Tests für das schreiben, was Sie entwickeln",
+        "An Code-Reviews teilnehmen und auf Feedback eingehen",
+        "Kurze schriftliche Updates zu Ihrem Fortschritt geben"
+      ],
+      "learn": [
+        "Wie ein echtes Webprojekt geplant, entwickelt und veröffentlicht wird",
+        "Gute Arbeitsgewohnheiten: Versionsverwaltung, Code-Review und Dokumentation",
+        "Wie Frontend und Backend zusammenspielen",
+        "Wie man im Team aus der Ferne zusammenarbeitet"
+      ],
+      "requirements": [
+        "Sie studieren ein informatiknahes Fach oder haben kürzlich abgeschlossen",
+        "Grundkenntnisse in JavaScript oder TypeScript und darin, wie das Web funktioniert",
+        "Etwas Erfahrung mit einem kleinen Projekt, auch einem privaten oder aus dem Studium",
+        "Ein GitHub-Profil, in dem wir Ihren Code sehen können",
+        "Neugier und die Bereitschaft, Fragen zu stellen",
+        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+      ],
+      "bonus": [
+        "Erfahrung mit React oder Next.js",
+        "Erfahrung mit Node.js und einer Datenbank wie PostgreSQL oder MongoDB",
+        "Sicherheit im Lesen von fremdem Code"
+      ],
+      "tools": [
+        "React / Next.js",
+        "Node.js / NestJS / Express",
+        "PostgreSQL / MySQL",
+        "MongoDB",
+        "Git und GitHub"
+      ],
+      "applyUrl": "https://forms.gle/L9nSkYcyJywGJxSS7"
+    },
+    {
+      "id": "mobile-application",
+      "icon": "Smartphone",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Eine Hand hält ein Smartphone mit einem App-Dashboard",
+      "title": "Praktikum Mobile Anwendungen",
+      "summary": "Helfen Sie mit, mobile Anwendungen zu entwickeln und zu verbessern.",
+      "points": [
+        "Bildschirme und Funktionen für mobile Apps entwickeln",
+        "Apps an APIs und Daten anbinden",
+        "Auf echten Geräten testen und gefundene Fehler beheben"
+      ],
+      "overview": "Im Praktikum Mobile Anwendungen helfen Sie mit, Apps zu entwickeln und zu verbessern, die auf Smartphones laufen. Sie arbeiten an echten Bildschirmen und Funktionen, testen sie auf echten Geräten und lernen, wie aus einer Idee eine Version wird, die Menschen installieren können.",
+      "responsibilities": [
+        "Bildschirme und Funktionen für mobile Apps entwickeln",
+        "Die App an APIs anbinden und Daten verarbeiten",
+        "Auf echten Geräten testen und die gefundenen Probleme beheben",
+        "Dem Design folgen und die Oberfläche flüssig und einheitlich halten",
+        "An Code-Reviews teilnehmen und kurze Fortschrittsupdates geben"
+      ],
+      "learn": [
+        "Wie mobile Apps aufgebaut und entwickelt werden",
+        "Wie Apps mit Servern kommunizieren und Daten speichern",
+        "Wie man auf echten Geräten testet und Fehler sucht",
+        "Wie man mit Designerinnen, Designern und Backend-Entwicklern zusammenarbeitet"
+      ],
+      "requirements": [
+        "Sie studieren ein informatiknahes Fach oder haben kürzlich abgeschlossen",
+        "Grundkenntnisse in einem mobilen Framework wie Flutter, React Native, Kotlin oder Swift",
+        "Mindestens eine kleine App oder ein kleines Projekt, das Sie selbst entwickelt haben, auch ein privates oder aus dem Studium",
+        "Ein GitHub-Profil, in dem wir Ihren Code sehen können",
+        "Neugier und die Bereitschaft, Fragen zu stellen",
+        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+      ],
+      "bonus": [
+        "Erfahrung mit Firebase oder REST-APIs",
+        "Eine App oder ein Demovideo, die Sie veröffentlicht oder aufgenommen haben",
+        "Interesse an App-Design und Benutzerfreundlichkeit"
+      ],
+      "tools": [
+        "Flutter / Dart",
+        "React Native",
+        "Kotlin / Java (Android)",
+        "Swift (iOS)",
+        "Firebase / REST-APIs"
+      ],
+      "applyUrl": "https://forms.gle/NhhBc77cZGoJXcbg6"
+    },
+    {
+      "id": "ui-ux-design",
+      "icon": "Palette",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Handgezeichnete Wireframe-Skizzen von App-Bildschirmen",
+      "title": "Praktikum UI/UX-Design",
+      "summary": "Helfen Sie mit, Oberflächen zu gestalten, die klar und angenehm zu bedienen sind.",
+      "points": [
+        "Wireframes, Mockups und Prototypen erstellen",
+        "Ein Designsystem mit aufbauen und pflegen",
+        "Entwürfe mit echten Nutzerinnen und Nutzern testen und verbessern"
+      ],
+      "overview": "Im Praktikum UI/UX-Design helfen Sie mit, wie unsere Produkte aussehen und sich anfühlen. Sie setzen Ideen in Wireframes und Prototypen um, testen sie mit echten Menschen und erleben, wie Ihre Entwürfe umgesetzt werden.",
+      "responsibilities": [
+        "Wireframes, Mockups und interaktive Prototypen erstellen",
+        "Ein Designsystem mit aufbauen und pflegen, damit die Bildschirme einheitlich bleiben",
+        "Entwürfe mit echten Nutzerinnen und Nutzern testen und anhand der Erkenntnisse verbessern",
+        "Mit Entwicklern zusammenarbeiten, damit Entwürfe wie vorgesehen umgesetzt werden",
+        "Ihre Arbeit präsentieren und Feedback dazu annehmen"
+      ],
+      "learn": [
+        "Wie ein Designprozess abläuft, von der Recherche bis zu fertigen Bildschirmen",
+        "Wie man unter realen Rahmenbedingungen wie Zeit und Code gestaltet",
+        "Wie man Entwürfe testet und die Ergebnisse nutzt",
+        "Wie Designer und Entwickler zusammenarbeiten"
+      ],
+      "requirements": [
+        "Sie studieren Design oder ein verwandtes Fach oder haben kürzlich abgeschlossen",
+        "Ein Portfolio mit einigen Projekten (Behance, Figma oder Dribbble)",
+        "Praktische Kenntnisse in Figma oder einem ähnlichen Designwerkzeug",
+        "Ein Verständnis grundlegender Prinzipien von Benutzerfreundlichkeit und Layout",
+        "Neugier und die Bereitschaft, Feedback anzunehmen",
+        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+      ],
+      "bonus": [
+        "Erfahrung beim Aufbau eines Designsystems",
+        "Erfahrung mit Nutzerforschung oder Usability-Tests",
+        "Ein grundlegendes Verständnis davon, wie Frontend-Code funktioniert"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD / Sketch",
+        "Adobe Photoshop / Illustrator",
+        "Canva",
+        "Prototyping-Werkzeuge"
+      ],
+      "applyUrl": "https://forms.gle/UjUEnzZbLbKXhG7j9"
+    },
+    {
+      "id": "social-media-manager",
+      "icon": "Megaphone",
+      "image": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Hände scrollen auf dem Smartphone durch einen Social-Media-Feed vor einem Laptop",
+      "title": "Praktikum Social-Media-Management",
+      "summary": "Helfen Sie mit, unsere Geschichte zu erzählen und unsere Online-Präsenz auszubauen.",
+      "points": [
+        "Beiträge für unsere Social-Media-Kanäle planen und schreiben",
+        "Einfache Grafiken und kurze Inhalte erstellen",
+        "Auswerten, was funktioniert, und Verbesserungen vorschlagen"
+      ],
+      "overview": "Im Praktikum Social-Media-Management helfen Sie uns, unsere Geschichte zu erzählen und die richtigen Menschen zu erreichen. Sie planen und schreiben Inhalte, erstellen einfache Grafiken und lernen aus dem, was die Zahlen zeigen.",
+      "responsibilities": [
+        "Beiträge für unsere Social-Media-Kanäle planen und schreiben",
+        "Einfache Grafiken und kurze Inhalte erstellen",
+        "Kommentare und Nachrichten freundlich und professionell beantworten",
+        "Auswerten, was funktioniert, und Verbesserungen vorschlagen",
+        "Tonalität und Optik über alle Kanäle hinweg einheitlich halten"
+      ],
+      "learn": [
+        "Wie man einen Redaktionsplan erstellt",
+        "Wie man für verschiedene Plattformen und Zielgruppen schreibt",
+        "Wie man grundlegende Leistungskennzahlen liest und daraus Maßnahmen ableitet",
+        "Wie ein kleines Technologieunternehmen über seine Arbeit kommuniziert"
+      ],
+      "requirements": [
+        "Sie studieren Marketing, Kommunikation oder ein verwandtes Fach oder haben kürzlich abgeschlossen",
+        "Gute Schreibfähigkeiten auf Englisch; weitere Sprachen sind ein Plus",
+        "Erfahrung beim Erstellen oder Betreuen von Inhalten für eine Seite oder ein Konto, auch ein privates oder aus dem Studium",
+        "Vertrautheit mit den wichtigsten Social-Media-Plattformen",
+        "Kreativität, Zuverlässigkeit und Liebe zum Detail",
+        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+      ],
+      "bonus": [
+        "Erfahrung mit Canva, CapCut oder ähnlichen Werkzeugen",
+        "Grundkenntnisse in Foto- oder Videobearbeitung",
+        "Interesse an Technologie und Software"
+      ],
+      "tools": [
+        "Facebook / Instagram",
+        "LinkedIn",
+        "TikTok / YouTube",
+        "Canva",
+        "CapCut / Videobearbeitungsprogramme"
+      ],
+      "applyUrl": "https://forms.gle/H2SgY89nVL5NAprF7"
+    }
+  ],
+  "apply": {
+    "kicker": "So bewerben Sie sich",
+    "title": "Vier Schritte, keine Überraschungen",
+    "steps": [
+      {
+        "title": "Stelle auswählen",
+        "desc": "Wählen Sie die Stelle, die am besten zu Ihnen passt."
+      },
+      {
+        "title": "Formular ausfüllen",
+        "desc": "Jede Stelle hat ein eigenes, kurzes Formular. Entwickler geben ein GitHub-Profil an, Designer einen Link zu ihrem Portfolio."
+      },
+      {
+        "title": "Wir prüfen Ihre Bewerbung",
+        "desc": "Unser Team liest jede Bewerbung."
+      },
+      {
+        "title": "Wir melden uns",
+        "desc": "Wir kontaktieren Kandidatinnen und Kandidaten in der engeren Auswahl per E-Mail."
+      }
+    ]
+  }
+}

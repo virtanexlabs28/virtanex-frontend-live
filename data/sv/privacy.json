@@ -3,7 +3,7 @@
   "metaDescription": "Hur Virtanex Labs samlar in, använder och skyddar personuppgifter när du besöker den här webbplatsen eller kontaktar oss, i enlighet med EU:s allmänna dataskyddsförordning (GDPR).",
   "kicker": "Juridisk information",
   "title": "Integritetspolicy",
-  "updated": "Senast uppdaterad: 24 november 2026",
+  "updated": "Senast uppdaterad: 30 november 2026",
   "intro": "Den här policyn förklarar vilka personuppgifter {company} samlar in via webbplatsen, varför vi samlar in dem, hur länge vi sparar dem och vilka rättigheter du har enligt EU:s allmänna dataskyddsförordning (GDPR, förordning (EU) 2016/679) och den finska dataskyddslagen. Vi begränsar insamlingen av uppgifter till det som behövs för att besvara dina meddelanden och driva en säker webbplats.",
   "tocLabel": "På den här sidan",
   "sections": [
@@ -25,6 +25,7 @@
       "items": [
         "Formuläret för projektförfrågan: ditt namn, din e-postadress, ditt företag (valfritt), den tjänst och tidsram du väljer samt meddelandet du skriver. Vi använder uppgifterna för att besvara din förfrågan och förbereda en offert. Rättslig grund: åtgärder som vidtas på din begäran innan ett avtal ingås (artikel 6.1 b GDPR) samt vårt berättigade intresse av att besvara affärsförfrågningar (artikel 6.1 f).",
         "Begäran om ett upptäcktssamtal: ditt namn, din e-postadress, det ämne och den mötestid du väljer samt eventuella anteckningar. Vi använder uppgifterna för att boka in och förbereda samtalet. Rättslig grund: artikel 6.1 b och artikel 6.1 f GDPR.",
+        "Praktikansökningar: de uppgifter du lämnar i ansökningsformuläret, till exempel ditt namn, din e-postadress, länkar till din portfolio eller GitHub-profil samt dina svar. Vi använder dem för att bedöma din ansökan och kontakta dig. Rättslig grund: åtgärder som vidtas på din begäran innan ett avtal ingås (artikel 6.1 b GDPR) samt vårt berättigade intresse av att rekrytera (artikel 6.1 f).",
         "E-post som du skickar direkt till oss: adressen, innehållet och eventuella bilagor, som används för att korrespondera med dig. Rättslig grund: artikel 6.1 b eller 6.1 f GDPR.",
         "Tekniska uppgifter och säkerhetsuppgifter: när du läser in en sida eller skickar in ett formulär behandlar vår hostinginfrastruktur din IP-adress och uppgifter om begäran (webbläsartyp, begärda sidor, tidpunkt) i serverloggar, och formuläret begränsar upprepade inskickningar per IP-adress med hjälp av kortlivat minne som töms inom några minuter. Vi använder detta för att leverera webbplatsen, förhindra missbruk och hålla den säker. Rättslig grund: berättigat intresse (artikel 6.1 f GDPR).",
         "Val av språk: hostingnätverket kan utifrån din IP-adress härleda ungefär vilket land du befinner dig i, så att vi kan visa webbplatsen på ett lämpligt språk. Vi använder uppgiften endast i det ögonblicket och lagrar den inte."
@@ -57,6 +58,7 @@
       ],
       "items": [
         "E-posttjänst: förfrågningar som skickas via formulären levereras till vår företagsbrevlåda, som tillhandahålls av Google (Gmail / Google Workspace).",
+        "Ansökningsformulär: jobbansökningar samlas in med Google Forms, så Google behandlar de uppgifter du skickar in för vår räkning.",
         "Hosting och nätverksinfrastruktur: leverantören som levererar den här webbplatsen och som kan behandla tekniska uppgifter, till exempel IP-adresser i serverloggar.",
         "Bildleverans: vissa fotografier på webbplatsen läses in från bildnätverket Unsplash (images.unsplash.com). Din webbläsare ansluter till den tjänsten för att hämta bilderna, så att den kan se din IP-adress och uppgifter om din webbläsare. Vi skickar inga andra uppgifter till den.",
         "Myndigheter, rådgivare eller domstolar, när vi enligt lag är skyldiga att lämna ut uppgifter eller behöver skydda våra rättigheter."
@@ -79,6 +81,7 @@
       "items": [
         "Förfrågningar och samtalsbegäranden: så länge som behövs för att hantera din begäran, och normalt raderas de inom 24 månader efter vår senaste kontakt om inget avtal ingås.",
         "Om vi börjar arbeta tillsammans: projekt- och avtalsunderlag sparas under hela uppdraget och därefter så länge som lagen kräver (till exempel bokföringsunderlag) eller för att kunna försvara rättsliga anspråk.",
+        "Jobbansökningar: sparas under rekryteringsprocessen och raderas normalt inom 12 månader efter att den avslutats, eller tidigare om du ber oss om det.",
         "Serverloggar: sparas under en kort period, normalt högst 30 dagar.",
         "Uppgifter för hastighetsbegränsning: lagras i minnet i cirka 10 minuter och kasseras sedan."
       ]

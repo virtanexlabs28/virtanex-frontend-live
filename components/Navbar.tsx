@@ -79,7 +79,7 @@ export function Navbar() {
               href={link.href}
               aria-current={isActive(link.href) ? 'page' : undefined}
               className={cn(
-                'block whitespace-nowrap rounded-full px-4 py-1.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+                'block whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm font-medium 2xl:px-4 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
                 isActive(link.href)
                   ? 'bg-foreground/20 text-foreground'
                   : 'text-foreground/75 hover:bg-foreground/15 hover:text-foreground',

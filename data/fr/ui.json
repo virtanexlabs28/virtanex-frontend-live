@@ -88,6 +88,10 @@
         "href": "/faq"
       },
       {
+        "label": "Carrières",
+        "href": "/careers"
+      },
+      {
         "label": "Contact",
         "href": "/contact"
       }
@@ -181,5 +185,29 @@
     "more": "Autres articles",
     "readMore": "Lire l'article",
     "cta": "Envie de parler de votre propre projet ?"
+  },
+  "careers": {
+    "unpaid": "Stage non rémunéré",
+    "remote": "Entièrement à distance",
+    "apply": "Postuler à ce poste",
+    "doing": "Ce que vous ferez",
+    "opens": "Ouvre le formulaire de candidature dans un nouvel onglet",
+    "privacy": "Votre candidature est collectée avec Google Forms et utilisée uniquement pour le recrutement. Consultez notre {link}.",
+    "privacyLink": "politique de confidentialité",
+    "details": "Voir les détails",
+    "back": "Retour à tous les postes",
+    "about": "À propos du poste",
+    "learn": "Ce que vous apprendrez",
+    "requirements": "Ce que nous recherchons",
+    "bonus": "Un plus",
+    "tools": "Outils et compétences",
+    "process": "Comment se déroule la sélection",
+    "others": "Autres postes ouverts",
+    "glance": "En un coup d'œil",
+    "location": "Lieu",
+    "hours": "Temps de travail",
+    "hoursValue": "40 heures par semaine",
+    "pay": "Rémunération",
+    "payValue": "Non rémunéré"
   }
 }

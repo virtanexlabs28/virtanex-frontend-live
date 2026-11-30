@@ -44,6 +44,12 @@
     "title": "Die Fragen, die wir am häufigsten hören.",
     "cta": "Alle Fragen lesen"
   },
+  "careers": {
+    "kicker": "Wir suchen Verstärkung",
+    "title": "Starten Sie bei uns als Praktikant.",
+    "description": "Vier unbezahlte Praktika für Studierende und Berufseinsteiger: Full-Stack, Mobile, UI/UX-Design und Social Media. Alle Stellen sind vollständig remote, mit 40 Stunden pro Woche.",
+    "cta": "Offene Stellen ansehen"
+  },
   "cta": {
     "kicker": "Sprechen wir",
     "title": "Sie haben ein Projekt im Kopf?",

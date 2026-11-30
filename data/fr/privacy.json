@@ -3,7 +3,7 @@
   "metaDescription": "Comment Virtanex Labs collecte, utilise et protège les données personnelles lorsque vous visitez ce site web ou nous contactez, conformément au Règlement général sur la protection des données de l'UE (RGPD).",
   "kicker": "Mentions légales",
   "title": "Politique de confidentialité",
-  "updated": "Dernière mise à jour : 24 novembre 2026",
+  "updated": "Dernière mise à jour : 30 novembre 2026",
   "intro": "La présente politique explique quelles données personnelles {company} collecte par l'intermédiaire de ce site web, pourquoi nous les collectons, combien de temps nous les conservons, ainsi que les droits dont vous disposez en vertu du Règlement général sur la protection des données de l'UE (RGPD, règlement (UE) 2016/679) et de la loi finlandaise sur la protection des données. Nous limitons la collecte de données au strict minimum nécessaire pour répondre à vos messages et exploiter un site web sécurisé.",
   "tocLabel": "Sur cette page",
   "sections": [
@@ -25,6 +25,7 @@
       "items": [
         "Formulaire de demande de projet : votre nom, votre adresse e-mail, votre société (facultatif), le service et le calendrier que vous choisissez, ainsi que le message que vous rédigez. Nous les utilisons pour répondre à votre demande et préparer une proposition. Base juridique : mesures précontractuelles prises à votre demande (article 6, paragraphe 1, point b) du RGPD) et notre intérêt légitime à répondre aux demandes commerciales (article 6, paragraphe 1, point f)).",
         "Demande d'appel de découverte : votre nom, votre adresse e-mail, le sujet et le créneau de rendez-vous que vous choisissez, ainsi que des notes facultatives. Nous les utilisons pour planifier et préparer l'appel. Base juridique : article 6, paragraphe 1, point b) et point f) du RGPD.",
+        "Candidatures aux stages : les informations que vous indiquez dans le formulaire de candidature, comme votre nom, votre adresse e-mail, les liens vers votre portfolio ou votre profil GitHub, et vos réponses. Nous les utilisons pour évaluer votre candidature et pour vous contacter. Base juridique : mesures prises à votre demande avant la conclusion d'un contrat (article 6, paragraphe 1, point b) du RGPD) et notre intérêt légitime à recruter (article 6, paragraphe 1, point f)).",
         "E-mail que vous nous envoyez directement : l'adresse, le contenu et les éventuelles pièces jointes, utilisés pour échanger avec vous. Base juridique : article 6, paragraphe 1, point b) ou f) du RGPD.",
         "Données techniques et de sécurité : lorsque vous chargez une page ou envoyez un formulaire, notre infrastructure d'hébergement traite votre adresse IP et les détails de la requête (type de navigateur, pages demandées, heure) dans les journaux du serveur, et le formulaire limite les envois répétés par adresse IP à l'aide d'une mémoire de courte durée qui est effacée en quelques minutes. Nous utilisons ces données pour fournir le site, prévenir les abus et en assurer la sécurité. Base juridique : intérêt légitime (article 6, paragraphe 1, point f) du RGPD).",
         "Sélection de la langue : le réseau d'hébergement peut déduire votre pays approximatif à partir de votre adresse IP afin que nous puissions afficher le site dans une langue adaptée. Nous l'utilisons uniquement à ce moment-là et ne la conservons pas."
@@ -57,6 +58,7 @@
       ],
       "items": [
         "Service de messagerie : les demandes envoyées via les formulaires sont acheminées vers notre boîte de messagerie professionnelle, fournie par Google (Gmail / Google Workspace).",
+        "Formulaires de candidature : les candidatures sont recueillies avec Google Forms, de sorte que Google traite pour notre compte les informations que vous envoyez.",
         "Hébergement et infrastructure réseau : le prestataire qui diffuse ce site web et qui peut traiter des données techniques, telles que les adresses IP, dans les journaux du serveur.",
         "Diffusion d'images : certaines photographies de ce site sont chargées depuis le réseau d'images Unsplash (images.unsplash.com). Votre navigateur se connecte à ce service pour récupérer les images : celui-ci peut donc voir votre adresse IP et les informations de votre navigateur. Nous ne lui transmettons aucune autre donnée.",
         "Autorités, conseillers ou tribunaux, lorsque nous sommes légalement tenus de communiquer des données ou avons besoin de protéger nos droits."
@@ -79,6 +81,7 @@
       "items": [
         "Demandes et demandes d'appel : aussi longtemps que nécessaire pour traiter votre demande, puis normalement supprimées dans les 24 mois suivant notre dernier contact si aucun contrat n'en résulte.",
         "Si nous commençons à travailler ensemble : les documents relatifs au projet et au contrat sont conservés pendant toute la durée de la mission, puis aussi longtemps que la loi l'exige (par exemple les pièces comptables) ou pour faire valoir ou défendre des droits en justice.",
+        "Candidatures : conservées pendant le processus de recrutement, puis normalement supprimées dans les 12 mois suivant sa clôture, ou plus tôt si vous nous le demandez.",
         "Journaux du serveur : conservés pendant une courte période, normalement pas plus de 30 jours.",
         "Données de limitation de débit : conservées en mémoire pendant environ 10 minutes, puis supprimées."
       ]

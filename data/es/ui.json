@@ -88,6 +88,10 @@
         "href": "/faq"
       },
       {
+        "label": "Empleo",
+        "href": "/careers"
+      },
+      {
         "label": "Contacto",
         "href": "/contact"
       }
@@ -181,5 +185,29 @@
     "more": "Más artículos",
     "readMore": "Leer el artículo",
     "cta": "¿Quiere hablar de su propio proyecto?"
+  },
+  "careers": {
+    "unpaid": "Prácticas no remuneradas",
+    "remote": "Totalmente remoto",
+    "apply": "Postularme a este puesto",
+    "doing": "Qué harás",
+    "opens": "Abre el formulario de solicitud en una pestaña nueva",
+    "privacy": "Su solicitud se recoge con Google Forms y se usa solo para la selección de personal. Consulte nuestra {link}.",
+    "privacyLink": "política de privacidad",
+    "details": "Ver detalles",
+    "back": "Volver a todos los puestos",
+    "about": "Sobre el puesto",
+    "learn": "Qué aprenderás",
+    "requirements": "Qué buscamos",
+    "bonus": "Se valora",
+    "tools": "Herramientas y habilidades",
+    "process": "Cómo es la selección",
+    "others": "Otros puestos abiertos",
+    "glance": "De un vistazo",
+    "location": "Ubicación",
+    "hours": "Jornada",
+    "hoursValue": "40 horas semanales",
+    "pay": "Remuneración",
+    "payValue": "Sin remuneración"
   }
 }

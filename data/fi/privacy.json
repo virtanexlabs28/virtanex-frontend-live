@@ -3,7 +3,7 @@
   "metaDescription": "Miten Virtanex Labs kerää, käyttää ja suojaa henkilötietoja, kun vierailet tällä verkkosivustolla tai otat meihin yhteyttä, EU:n yleisen tietosuoja-asetuksen (GDPR) mukaisesti.",
   "kicker": "Juridiikka",
   "title": "Tietosuojaseloste",
-  "updated": "Päivitetty viimeksi: 24. marraskuuta 2026",
+  "updated": "Päivitetty viimeksi: 30. marraskuuta 2026",
   "intro": "Tässä selosteessa kerrotaan, mitä henkilötietoja {company} kerää tämän verkkosivuston kautta, miksi keräämme niitä, kuinka kauan säilytämme ne sekä mitä oikeuksia sinulla on EU:n yleisen tietosuoja-asetuksen (GDPR, Regulation (EU) 2016/679) ja Suomen tietosuojalain nojalla. Rajaamme tietojen keräämisen siihen, mikä on välttämätöntä viesteihisi vastaamiseksi ja verkkosivuston turvalliseksi ylläpitämiseksi.",
   "tocLabel": "Tällä sivulla",
   "sections": [
@@ -25,6 +25,7 @@
       "items": [
         "Projektikyselylomake: nimesi, sähköpostiosoitteesi, yrityksesi (valinnainen), valitsemasi palvelu ja aikataulu sekä kirjoittamasi viesti. Käytämme tietoja kyselyysi vastaamiseen ja tarjouksen valmisteluun. Käsittelyn oikeusperuste: toimenpiteet, jotka toteutetaan rekisteröidyn pyynnöstä ennen sopimuksen tekemistä (GDPR 6 artiklan 1 kohdan b alakohta), sekä oikeutettu etumme vastata yhteydenottoihin (6 artiklan 1 kohdan f alakohta).",
         "Keskustelupyyntö: nimesi, sähköpostiosoitteesi, valitsemasi aihe ja tapaamisajankohta sekä valinnaiset lisätiedot. Käytämme tietoja puhelun sopimiseen ja valmisteluun. Käsittelyn oikeusperuste: GDPR 6 artiklan 1 kohdan b alakohta ja f alakohta.",
+        "Harjoittelupaikkahakemukset: hakulomakkeella antamasi tiedot, kuten nimesi, sähköpostiosoitteesi, linkit portfolioosi tai GitHub-profiiliisi sekä vastauksesi. Käytämme tietoja hakemuksesi arviointiin ja sinuun yhteydenottoon. Käsittelyn oikeusperuste: toimenpiteet, jotka toteutetaan rekisteröidyn pyynnöstä ennen sopimuksen tekemistä (GDPR 6 artiklan 1 kohdan b alakohta), sekä oikeutettu etumme rekrytointiin (6 artiklan 1 kohdan f alakohta).",
         "Meille suoraan lähettämäsi sähköposti: osoite, sisältö ja mahdolliset liitteet, joita käytämme kirjeenvaihtoon kanssasi. Käsittelyn oikeusperuste: GDPR 6 artiklan 1 kohdan b alakohta tai f alakohta.",
         "Tekniset ja turvallisuustiedot: kun lataat sivun tai lähetät lomakkeen, palvelinympäristömme käsittelee IP-osoitettasi ja pyynnön tietoja (selaimen tyyppi, pyydetyt sivut, ajankohta) palvelinlokeissa, ja lomake rajoittaa toistuvia lähetyksiä IP-osoitetta kohden lyhytaikaisen muistin avulla, joka tyhjennetään muutamassa minuutissa. Käytämme tietoja sivuston toimittamiseen, väärinkäytösten estämiseen ja sivuston turvallisuuden ylläpitämiseen. Käsittelyn oikeusperuste: oikeutettu etu (GDPR 6 artiklan 1 kohdan f alakohta).",
         "Kielen valinta: hosting-verkko voi päätellä likimääräisen maasi IP-osoitteestasi, jotta voimme näyttää sivuston sopivalla kielellä. Käytämme tietoa vain sillä hetkellä emmekä tallenna sitä."
@@ -57,6 +58,7 @@
       ],
       "items": [
         "Sähköpostipalvelu: lomakkeiden kautta lähetetyt kyselyt toimitetaan yrityksemme sähköpostilaatikkoon, jonka tarjoaa Google (Gmail / Google Workspace).",
+        "Hakulomakkeet: työhakemukset kerätään Google Forms -palvelulla, joten Google käsittelee lähettämiäsi tietoja puolestamme.",
         "Hosting- ja verkkoinfrastruktuuri: palveluntarjoaja, joka tarjoaa tämän verkkosivuston ja voi käsitellä teknisiä tietoja, kuten IP-osoitteita, palvelinlokeissa.",
         "Kuvien toimitus: osa tämän sivuston valokuvista ladataan Unsplash-kuvaverkosta (images.unsplash.com). Selaimesi muodostaa yhteyden kyseiseen palveluun kuvien hakemiseksi, joten palvelu voi nähdä IP-osoitteesi ja selaimesi tiedot. Emme lähetä sille mitään muita tietoja.",
         "Viranomaiset, neuvonantajat tai tuomioistuimet, kun olemme lain nojalla velvollisia luovuttamaan tietoja tai meidän on suojattava oikeudellisia oikeuksiamme."
@@ -79,6 +81,7 @@
       "items": [
         "Kyselyt ja keskustelupyynnöt: niin kauan kuin pyyntösi käsittely edellyttää, ja ne poistetaan yleensä 24 kuukauden kuluessa viimeisestä yhteydenotosta, jos sopimusta ei synny.",
         "Jos aloitamme yhteistyön: projekti- ja sopimustietoja säilytetään toimeksiannon ajan ja sen jälkeen niin kauan kuin laki edellyttää (esimerkiksi kirjanpitoaineisto) tai oikeusvaateiden puolustamiseksi.",
+        "Työhakemukset: säilytetään rekrytointiprosessin ajan ja poistetaan yleensä 12 kuukauden kuluessa sen päättymisestä tai aiemmin, jos pyydät sitä.",
         "Palvelinlokit: säilytetään lyhyen ajan, yleensä enintään 30 päivää.",
         "Käyttörajoitustiedot: säilytetään muistissa noin 10 minuuttia ja hävitetään sen jälkeen."
       ]

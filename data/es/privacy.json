@@ -3,7 +3,7 @@
   "metaDescription": "Cómo Virtanex Labs recoge, utiliza y protege los datos personales cuando usted visita este sitio web o se pone en contacto con nosotros, de conformidad con el Reglamento General de Protección de Datos de la UE (RGPD).",
   "kicker": "Aviso legal",
   "title": "Política de privacidad",
-  "updated": "Última actualización: 24 de noviembre de 2026",
+  "updated": "Última actualización: 30 de noviembre de 2026",
   "intro": "Esta política explica qué datos personales recoge {company} a través de este sitio web, por qué los recoge, durante cuánto tiempo los conserva y qué derechos le asisten en virtud del Reglamento General de Protección de Datos de la UE (RGPD, Reglamento (UE) 2016/679) y de la Ley finlandesa de protección de datos. Limitamos la recogida de datos al mínimo necesario para responder a sus mensajes y para mantener un sitio web seguro.",
   "tocLabel": "En esta página",
   "sections": [
@@ -25,6 +25,7 @@
       "items": [
         "Formulario de consulta de proyecto: su nombre, dirección de correo electrónico, empresa (opcional), el servicio y el plazo que elija, y el mensaje que escriba. Lo utilizamos para responder a su consulta y preparar una propuesta. Base jurídica: la aplicación de medidas precontractuales a petición suya (artículo 6, apartado 1, letra b) del RGPD) y nuestro interés legítimo en responder a consultas comerciales (artículo 6, apartado 1, letra f)).",
         "Solicitud de llamada de descubrimiento: su nombre, dirección de correo electrónico, el tema y la franja horaria de reunión que elija, y notas opcionales. Lo utilizamos para programar y preparar la llamada. Base jurídica: artículo 6, apartado 1, letra b) y artículo 6, apartado 1, letra f) del RGPD.",
+        "Solicitudes de prácticas: los datos que facilite en el formulario de solicitud, como su nombre, dirección de correo electrónico, enlaces a su portafolio o perfil de GitHub y sus respuestas. Los utilizamos para evaluar su solicitud y ponernos en contacto con usted. Base jurídica: la aplicación de medidas precontractuales a petición suya (artículo 6, apartado 1, letra b) del RGPD) y nuestro interés legítimo en la contratación de personal (artículo 6, apartado 1, letra f)).",
         "Correo electrónico que nos envíe directamente: la dirección, el contenido y los archivos adjuntos, que se utilizan para mantener correspondencia con usted. Base jurídica: artículo 6, apartado 1, letra b) o letra f) del RGPD.",
         "Datos técnicos y de seguridad: cuando carga una página o envía un formulario, nuestra infraestructura de alojamiento trata su dirección IP y los detalles de la solicitud (tipo de navegador, páginas solicitadas, hora) en registros del servidor, y el formulario limita los envíos repetidos por dirección IP mediante una memoria de corta duración que se borra en cuestión de minutos. Lo utilizamos para prestar el servicio del sitio, prevenir abusos y mantenerlo seguro. Base jurídica: interés legítimo (artículo 6, apartado 1, letra f) del RGPD).",
         "Selección de idioma: la red de alojamiento puede deducir su país aproximado a partir de su dirección IP para que podamos mostrar el sitio en un idioma adecuado. Lo utilizamos únicamente en ese momento y no lo almacenamos."
@@ -57,6 +58,7 @@
       ],
       "items": [
         "Servicio de correo electrónico: las consultas enviadas a través de los formularios se entregan en nuestro buzón corporativo, proporcionado por Google (Gmail / Google Workspace).",
+        "Formularios de solicitud: las solicitudes de empleo y de prácticas se recogen con Google Forms, por lo que Google trata por cuenta nuestra los datos que usted envía.",
         "Infraestructura de alojamiento y de red: el proveedor que sirve este sitio web y que puede tratar datos técnicos, como las direcciones IP en los registros del servidor.",
         "Entrega de imágenes: algunas fotografías de este sitio se cargan desde la red de imágenes de Unsplash (images.unsplash.com). Su navegador se conecta a ese servicio para obtener las imágenes, por lo que este puede ver su dirección IP y los datos de su navegador. No le enviamos ningún otro dato.",
         "Autoridades, asesores o tribunales, cuando estemos legalmente obligados a comunicar datos o necesitemos proteger nuestros derechos legales."
@@ -79,6 +81,7 @@
       "items": [
         "Consultas y solicitudes de llamada: durante el tiempo necesario para gestionar su solicitud y, normalmente, se eliminan en un plazo de 24 meses desde nuestro último contacto si no se formaliza ningún contrato.",
         "Si comenzamos a trabajar juntos: los registros del proyecto y del contrato se conservan durante la duración de la relación y, después, durante el tiempo que exija la ley (por ejemplo, los registros contables) o para defender reclamaciones legales.",
+        "Solicitudes de empleo y de prácticas: se conservan durante el proceso de selección y, normalmente, se eliminan en un plazo de 12 meses desde su finalización, o antes si nos lo solicita.",
         "Registros del servidor: se conservan durante un breve período, normalmente no superior a 30 días.",
         "Datos de limitación de frecuencia: se mantienen en memoria durante unos 10 minutos y después se descartan."
       ]

@@ -1,0 +1,251 @@
+{
+  "metaTitle": "Carrières",
+  "metaDescription": "Offres de stage chez Virtanex Labs : développeur full-stack, application mobile, design UI/UX et community manager. Des stages non rémunérés, avec de vrais projets et un mentor. Tous les postes se font entièrement à distance, à raison de 40 heures par semaine.",
+  "notice": {
+    "title": "À noter : ces stages ne sont pas rémunérés",
+    "body": "Les stages ne sont pas rémunérés. En échange, vous travaillez sur de vrais projets, vous apprenez auprès d'un mentor et vous construisez une expérience que vous pouvez montrer. Les stagiaires qui se distinguent peuvent être envisagés pour des postes à temps plein chez nous. Le travail se fait entièrement à distance, à raison de 40 heures par semaine : vous pouvez participer de n'importe où."
+  },
+  "perks": {
+    "kicker": "Ce que vous obtenez",
+    "title": "Ce qu'un stage chez nous vous apporte",
+    "items": [
+      {
+        "title": "De vrais projets",
+        "desc": "Vous travaillez sur de vraies missions de projet, pas sur des exercices inventés pour la formation."
+      },
+      {
+        "title": "Un mentor",
+        "desc": "Un membre expérimenté de l'équipe guide votre travail et vous fait régulièrement des retours."
+      },
+      {
+        "title": "Une expérience à montrer",
+        "desc": "Vous repartez avec des réalisations à intégrer à votre portfolio et dont vous pouvez parler en entretien."
+      },
+      {
+        "title": "Une voie vers le temps plein",
+        "desc": "Les stagiaires qui se distinguent peuvent être envisagés pour des postes à temps plein chez nous."
+      }
+    ]
+  },
+  "rolesIntro": {
+    "kicker": "Postes ouverts",
+    "title": "Quatre stages, un pour chaque profil de créateur.",
+    "description": "Chaque poste a son propre court formulaire de candidature. Choisissez celui qui vous correspond le mieux."
+  },
+  "roles": [
+    {
+      "id": "full-stack-developer",
+      "icon": "Code2",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Un développeur écrit du code sur un ordinateur portable",
+      "title": "Stagiaire développeur full-stack",
+      "summary": "Participez à la création d'applications web, du frontend au backend.",
+      "points": [
+        "Développer et améliorer des fonctionnalités d'applications web",
+        "Travailler avec des API, des bases de données et des outils web modernes",
+        "Participer aux revues de code et acquérir de bonnes pratiques d'ingénierie"
+      ],
+      "overview": "En tant que stagiaire développeur full-stack, vous travaillez sur de vraies applications web, de l'écran que voit l'utilisateur jusqu'aux données qui se trouvent derrière. Vous êtes accompagné par un mentor, vous prenez en charge des tâches bien cadrées, et votre travail est relu puis mis en production.",
+      "responsibilities": [
+        "Développer et améliorer des fonctionnalités d'applications web, côté frontend comme côté backend",
+        "Travailler avec des API et des bases de données, et les relier à l'interface",
+        "Écrire un code propre et lisible, ainsi que des tests pour ce que vous développez",
+        "Participer aux revues de code et tenir compte des retours",
+        "Partager de courts points d'avancement écrits"
+      ],
+      "learn": [
+        "Comment un vrai projet web est planifié, construit et mis en production",
+        "Les bonnes habitudes : gestion de versions, revue de code et documentation",
+        "Comment le frontend et le backend s'articulent",
+        "Comment travailler en équipe à distance"
+      ],
+      "requirements": [
+        "Études dans un domaine lié à l'informatique, ou diplôme récent",
+        "Connaissances de base en JavaScript ou TypeScript et du fonctionnement du web",
+        "Une première expérience de création d'un petit projet, même personnel ou réalisé en cours",
+        "Un profil GitHub où nous pouvons voir votre code",
+        "De la curiosité et l'envie de poser des questions",
+        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+      ],
+      "bonus": [
+        "Expérience avec React ou Next.js",
+        "Expérience avec Node.js et une base de données comme PostgreSQL ou MongoDB",
+        "Aisance pour lire le code des autres"
+      ],
+      "tools": [
+        "React / Next.js",
+        "Node.js / NestJS / Express",
+        "PostgreSQL / MySQL",
+        "MongoDB",
+        "Git et GitHub"
+      ],
+      "applyUrl": "https://forms.gle/L9nSkYcyJywGJxSS7"
+    },
+    {
+      "id": "mobile-application",
+      "icon": "Smartphone",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Une main tient un téléphone affichant le tableau de bord d'une application",
+      "title": "Stagiaire développeur d'applications mobiles",
+      "summary": "Participez à la création et à l'amélioration d'applications mobiles.",
+      "points": [
+        "Développer des écrans et des fonctionnalités pour des applications mobiles",
+        "Connecter les applications à des API et à des données",
+        "Tester sur de vrais appareils et corriger ce que vous trouvez"
+      ],
+      "overview": "En tant que stagiaire développeur d'applications mobiles, vous participez à la création et à l'amélioration d'applications qui tournent sur smartphone. Vous travaillez sur de vrais écrans et de vraies fonctionnalités, vous les testez sur de vrais appareils et vous apprenez comment une application mobile passe d'une idée à une version que les gens peuvent installer.",
+      "responsibilities": [
+        "Développer des écrans et des fonctionnalités pour des applications mobiles",
+        "Connecter l'application à des API et gérer les données",
+        "Tester sur de vrais appareils et corriger les problèmes que vous trouvez",
+        "Respecter le design et garder une interface fluide et cohérente",
+        "Participer aux revues de code et partager de courts points d'avancement"
+      ],
+      "learn": [
+        "Comment les applications mobiles sont structurées et construites",
+        "Comment les applications communiquent avec des serveurs et stockent des données",
+        "Comment tester et déboguer sur de vrais appareils",
+        "Comment travailler avec des designers et des développeurs backend"
+      ],
+      "requirements": [
+        "Études dans un domaine lié à l'informatique, ou diplôme récent",
+        "Connaissances de base d'un framework mobile comme Flutter, React Native, Kotlin ou Swift",
+        "Au moins une petite application ou un projet que vous avez réalisé, même personnel ou réalisé en cours",
+        "Un profil GitHub où nous pouvons voir votre code",
+        "De la curiosité et l'envie de poser des questions",
+        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+      ],
+      "bonus": [
+        "Expérience avec Firebase ou les API REST",
+        "Une application ou une vidéo de démonstration que vous avez publiée ou enregistrée",
+        "De l'intérêt pour le design d'applications et la facilité d'utilisation"
+      ],
+      "tools": [
+        "Flutter / Dart",
+        "React Native",
+        "Kotlin / Java (Android)",
+        "Swift (iOS)",
+        "Firebase / API REST"
+      ],
+      "applyUrl": "https://forms.gle/NhhBc77cZGoJXcbg6"
+    },
+    {
+      "id": "ui-ux-design",
+      "icon": "Palette",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Croquis de wireframes dessinés à la main pour des écrans d'application",
+      "title": "Stagiaire en design UI/UX",
+      "summary": "Participez à la conception d'interfaces claires et agréables à utiliser.",
+      "points": [
+        "Créer des wireframes, des maquettes et des prototypes",
+        "Contribuer à la création et à l'entretien d'un design system",
+        "Tester les designs avec de vrais utilisateurs et les améliorer"
+      ],
+      "overview": "En tant que stagiaire en design UI/UX, vous contribuez à façonner l'apparence et la sensation de nos produits. Vous transformez des idées en wireframes et en prototypes, vous les testez avec de vraies personnes et vous voyez vos designs être développés.",
+      "responsibilities": [
+        "Créer des wireframes, des maquettes et des prototypes interactifs",
+        "Contribuer à la création et à l'entretien d'un design system pour que les écrans restent cohérents",
+        "Tester les designs avec de vrais utilisateurs et les améliorer en fonction de ce que vous apprenez",
+        "Travailler avec les développeurs pour que les designs soient réalisés comme prévu",
+        "Présenter votre travail et recueillir des retours"
+      ],
+      "learn": [
+        "Comment se déroule un processus de design, de la recherche aux écrans finalisés",
+        "Comment concevoir dans le cadre de contraintes réelles, comme le temps et le code",
+        "Comment tester des designs et exploiter ce que vous constatez",
+        "Comment designers et développeurs travaillent ensemble"
+      ],
+      "requirements": [
+        "Études en design ou dans un domaine lié, ou diplôme récent",
+        "Un portfolio avec quelques projets (Behance, Figma ou Dribbble)",
+        "Bonne maîtrise de Figma ou d'un outil de design similaire",
+        "Une compréhension des principes de base de l'utilisabilité et de la mise en page",
+        "De la curiosité et l'envie d'accueillir les retours",
+        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+      ],
+      "bonus": [
+        "Expérience dans la création d'un design system",
+        "Expérience en recherche utilisateur ou en tests d'utilisabilité",
+        "Une compréhension de base du fonctionnement du code frontend"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD / Sketch",
+        "Adobe Photoshop / Illustrator",
+        "Canva",
+        "Outils de prototypage"
+      ],
+      "applyUrl": "https://forms.gle/UjUEnzZbLbKXhG7j9"
+    },
+    {
+      "id": "social-media-manager",
+      "icon": "Megaphone",
+      "image": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Des mains font défiler un fil de réseau social sur un téléphone devant un ordinateur portable",
+      "title": "Stagiaire community manager",
+      "summary": "Aidez-nous à raconter notre histoire et à développer notre présence en ligne.",
+      "points": [
+        "Planifier et rédiger des publications pour nos réseaux sociaux",
+        "Créer des visuels simples et des contenus courts",
+        "Suivre ce qui fonctionne et proposer des améliorations"
+      ],
+      "overview": "En tant que stagiaire community manager, vous nous aidez à raconter notre histoire et à toucher les bonnes personnes. Vous planifiez et rédigez des contenus, vous créez des visuels simples et vous apprenez à partir de ce que montrent les chiffres.",
+      "responsibilities": [
+        "Planifier et rédiger des publications pour nos réseaux sociaux",
+        "Créer des visuels simples et des contenus courts",
+        "Répondre aux commentaires et aux messages de manière amicale et professionnelle",
+        "Suivre ce qui fonctionne et proposer des améliorations",
+        "Garder un ton et des visuels cohérents sur l'ensemble des canaux"
+      ],
+      "learn": [
+        "Comment planifier un calendrier éditorial",
+        "Comment écrire pour différentes plateformes et différents publics",
+        "Comment lire des indicateurs de performance de base et agir en conséquence",
+        "Comment une petite entreprise technologique communique sur son travail"
+      ],
+      "requirements": [
+        "Études en marketing, en communication ou dans un domaine lié, ou diplôme récent",
+        "Bonne expression écrite en anglais ; d'autres langues sont un plus",
+        "Expérience de création ou de gestion de contenu pour une page ou un compte, même personnel ou étudiant",
+        "Familiarité avec les principales plateformes de réseaux sociaux",
+        "Créativité, fiabilité et sens du détail",
+        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+      ],
+      "bonus": [
+        "Expérience avec Canva, CapCut ou des outils similaires",
+        "Notions de base en retouche photo ou en montage vidéo",
+        "De l'intérêt pour la technologie et les logiciels"
+      ],
+      "tools": [
+        "Facebook / Instagram",
+        "LinkedIn",
+        "TikTok / YouTube",
+        "Canva",
+        "CapCut / outils de montage vidéo"
+      ],
+      "applyUrl": "https://forms.gle/H2SgY89nVL5NAprF7"
+    }
+  ],
+  "apply": {
+    "kicker": "Comment postuler",
+    "title": "Quatre étapes, sans mauvaise surprise",
+    "steps": [
+      {
+        "title": "Choisissez un poste",
+        "desc": "Choisissez le poste qui vous correspond le mieux."
+      },
+      {
+        "title": "Remplissez le formulaire",
+        "desc": "Chaque poste a son propre court formulaire. Les développeurs partagent un profil GitHub, et les designers un lien vers leur portfolio."
+      },
+      {
+        "title": "Nous l'examinons",
+        "desc": "Notre équipe lit chaque candidature."
+      },
+      {
+        "title": "Nous vous répondons",
+        "desc": "Nous contactons par e-mail les candidats présélectionnés."
+      }
+    ]
+  }
+}

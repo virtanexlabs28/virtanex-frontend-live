@@ -1,0 +1,251 @@
+{
+  "metaTitle": "Empleo",
+  "metaDescription": "Puestos de prácticas en Virtanex Labs: desarrollador full-stack, aplicaciones móviles, diseño UI/UX y community manager. Prácticas no remuneradas con proyectos reales y mentoría. Todos los puestos son totalmente remotos, con 40 horas semanales.",
+  "notice": {
+    "title": "Importante: son prácticas no remuneradas",
+    "body": "Las prácticas no son remuneradas. A cambio, trabajará en proyectos reales, aprenderá de un mentor y adquirirá experiencia que podrá mostrar. Quienes obtengan buenos resultados podrán ser tenidos en cuenta para oportunidades a tiempo completo con nosotros. El trabajo es totalmente remoto y ocupa 40 horas semanales, así que puedes participar desde cualquier lugar."
+  },
+  "perks": {
+    "kicker": "Qué obtiene",
+    "title": "Lo que le aportan unas prácticas con nosotros",
+    "items": [
+      {
+        "title": "Proyectos reales",
+        "desc": "Trabajará en tareas de proyectos reales, no en ejercicios inventados para la formación."
+      },
+      {
+        "title": "Un mentor",
+        "desc": "Un miembro experimentado del equipo guiará su trabajo y le dará comentarios con regularidad."
+      },
+      {
+        "title": "Experiencia que puede mostrar",
+        "desc": "Terminará con trabajos que podrá incluir en un portafolio y comentar en entrevistas."
+      },
+      {
+        "title": "Un camino hacia el tiempo completo",
+        "desc": "Quienes destaquen podrán ser tenidos en cuenta para oportunidades a tiempo completo con nosotros."
+      }
+    ]
+  },
+  "rolesIntro": {
+    "kicker": "Puestos abiertos",
+    "title": "Cuatro prácticas, una para cada tipo de creador.",
+    "description": "Cada puesto tiene su propio formulario de solicitud, breve. Elija el que mejor se adapte a usted."
+  },
+  "roles": [
+    {
+      "id": "full-stack-developer",
+      "icon": "Code2",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Un desarrollador escribe código en un portátil",
+      "title": "Prácticas de desarrollo full-stack",
+      "summary": "Ayude a crear aplicaciones web, tanto en el frontend como en el backend.",
+      "points": [
+        "Crear y mejorar funcionalidades de aplicaciones web",
+        "Trabajar con API, bases de datos y herramientas web modernas",
+        "Participar en revisiones de código y aprender buenas prácticas de ingeniería"
+      ],
+      "overview": "Como becario o becaria de desarrollo full-stack, trabajará en aplicaciones web reales, desde la pantalla que ve el usuario hasta los datos que hay detrás. Trabajará con un mentor, asumirá tareas bien delimitadas y verá cómo su trabajo se revisa y se publica.",
+      "responsibilities": [
+        "Crear y mejorar funcionalidades de aplicaciones web, tanto en el frontend como en el backend",
+        "Trabajar con API y bases de datos, y conectarlas con la interfaz",
+        "Escribir código limpio y legible, y pruebas para lo que construya",
+        "Participar en revisiones de código y responder a los comentarios",
+        "Compartir breves informes escritos sobre su progreso"
+      ],
+      "learn": [
+        "Cómo se planifica, se crea y se publica un proyecto web real",
+        "Buenos hábitos: control de versiones, revisión de código y documentación",
+        "Cómo encajan el frontend y el backend",
+        "Cómo trabajar en equipo de forma remota"
+      ],
+      "requirements": [
+        "Estar estudiando una carrera relacionada con la informática o haber terminado recientemente",
+        "Conocimientos básicos de JavaScript o TypeScript y de cómo funciona la web",
+        "Alguna experiencia creando un proyecto pequeño, aunque sea personal o de clase",
+        "Un perfil de GitHub donde podamos ver su código",
+        "Curiosidad y disposición para hacer preguntas",
+        "Poder dedicar 40 horas semanales, trabajando en remoto"
+      ],
+      "bonus": [
+        "Experiencia con React o Next.js",
+        "Experiencia con Node.js y una base de datos como PostgreSQL o MongoDB",
+        "Soltura para leer el código de otras personas"
+      ],
+      "tools": [
+        "React / Next.js",
+        "Node.js / NestJS / Express",
+        "PostgreSQL / MySQL",
+        "MongoDB",
+        "Git y GitHub"
+      ],
+      "applyUrl": "https://forms.gle/L9nSkYcyJywGJxSS7"
+    },
+    {
+      "id": "mobile-application",
+      "icon": "Smartphone",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Una mano sostiene un teléfono que muestra el panel de una aplicación",
+      "title": "Prácticas de aplicaciones móviles",
+      "summary": "Ayude a crear y mejorar aplicaciones móviles.",
+      "points": [
+        "Crear pantallas y funcionalidades para aplicaciones móviles",
+        "Conectar las aplicaciones con API y datos",
+        "Probar en dispositivos reales y corregir lo que encuentre"
+      ],
+      "overview": "Como becario o becaria de aplicaciones móviles, ayudará a crear y mejorar aplicaciones que se ejecutan en teléfonos. Trabajará en pantallas y funcionalidades reales, las probará en dispositivos reales y aprenderá cómo una aplicación móvil pasa de ser una idea a una versión que la gente puede instalar.",
+      "responsibilities": [
+        "Crear pantallas y funcionalidades para aplicaciones móviles",
+        "Conectar la aplicación con API y gestionar datos",
+        "Probar en dispositivos reales y corregir los problemas que encuentre",
+        "Seguir el diseño y mantener la interfaz fluida y coherente",
+        "Participar en revisiones de código y compartir breves informes de progreso"
+      ],
+      "learn": [
+        "Cómo se estructuran y se crean las aplicaciones móviles",
+        "Cómo se comunican las aplicaciones con los servidores y almacenan datos",
+        "Cómo probar y depurar en dispositivos reales",
+        "Cómo trabajar con diseñadores y desarrolladores de backend"
+      ],
+      "requirements": [
+        "Estar estudiando una carrera relacionada con la informática o haber terminado recientemente",
+        "Conocimientos básicos de un framework móvil como Flutter, React Native, Kotlin o Swift",
+        "Al menos una aplicación o proyecto pequeño que haya creado, aunque sea personal o de clase",
+        "Un perfil de GitHub donde podamos ver su código",
+        "Curiosidad y disposición para hacer preguntas",
+        "Poder dedicar 40 horas semanales, trabajando en remoto"
+      ],
+      "bonus": [
+        "Experiencia con Firebase o API REST",
+        "Una aplicación que haya publicado o un vídeo de demostración que haya grabado",
+        "Interés por el diseño y la usabilidad de las aplicaciones"
+      ],
+      "tools": [
+        "Flutter / Dart",
+        "React Native",
+        "Kotlin / Java (Android)",
+        "Swift (iOS)",
+        "Firebase / API REST"
+      ],
+      "applyUrl": "https://forms.gle/NhhBc77cZGoJXcbg6"
+    },
+    {
+      "id": "ui-ux-design",
+      "icon": "Palette",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Bocetos de wireframes dibujados a mano de pantallas de una aplicación",
+      "title": "Prácticas de diseño UI/UX",
+      "summary": "Ayude a diseñar interfaces claras y agradables de usar.",
+      "points": [
+        "Crear wireframes, maquetas y prototipos",
+        "Ayudar a crear y mantener un sistema de diseño",
+        "Probar los diseños con usuarios reales y mejorarlos"
+      ],
+      "overview": "Como becario o becaria de diseño UI/UX, ayudará a dar forma al aspecto y a la experiencia de nuestros productos. Convertirá ideas en wireframes y prototipos, los probará con personas reales y verá cómo se construyen sus diseños.",
+      "responsibilities": [
+        "Crear wireframes, maquetas y prototipos interactivos",
+        "Ayudar a crear y mantener un sistema de diseño para que las pantallas sean coherentes",
+        "Probar los diseños con usuarios reales y mejorarlos según lo que aprenda",
+        "Trabajar con los desarrolladores para que los diseños se construyan tal como se concibieron",
+        "Presentar su trabajo y recibir comentarios sobre él"
+      ],
+      "learn": [
+        "Cómo se desarrolla un proceso de diseño, desde la investigación hasta las pantallas finales",
+        "Cómo diseñar dentro de limitaciones reales, como el tiempo y el código",
+        "Cómo probar los diseños y aprovechar lo que descubra",
+        "Cómo trabajan juntos diseñadores y desarrolladores"
+      ],
+      "requirements": [
+        "Estar estudiando diseño o una carrera relacionada, o haber terminado recientemente",
+        "Un portafolio con algunos proyectos (Behance, Figma o Dribbble)",
+        "Conocimientos prácticos de Figma o de una herramienta de diseño similar",
+        "Comprensión de los principios básicos de usabilidad y composición",
+        "Curiosidad y disposición para recibir comentarios",
+        "Poder dedicar 40 horas semanales, trabajando en remoto"
+      ],
+      "bonus": [
+        "Experiencia creando un sistema de diseño",
+        "Experiencia en investigación de usuarios o pruebas de usabilidad",
+        "Comprensión básica de cómo funciona el código del frontend"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD / Sketch",
+        "Adobe Photoshop / Illustrator",
+        "Canva",
+        "Herramientas de prototipado"
+      ],
+      "applyUrl": "https://forms.gle/UjUEnzZbLbKXhG7j9"
+    },
+    {
+      "id": "social-media-manager",
+      "icon": "Megaphone",
+      "image": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Manos desplazándose por un feed de redes sociales en el móvil delante de un portátil",
+      "title": "Prácticas de community manager",
+      "summary": "Ayude a contar nuestra historia y a aumentar nuestra presencia en línea.",
+      "points": [
+        "Planificar y redactar publicaciones para nuestros canales sociales",
+        "Crear recursos visuales sencillos y contenido breve",
+        "Hacer seguimiento de lo que funciona y proponer mejoras"
+      ],
+      "overview": "Como becario o becaria de community manager, nos ayudará a contar nuestra historia y a llegar a las personas adecuadas. Planificará y redactará contenido, creará recursos visuales sencillos y aprenderá de lo que muestran las cifras.",
+      "responsibilities": [
+        "Planificar y redactar publicaciones para nuestros canales sociales",
+        "Crear recursos visuales sencillos y contenido breve",
+        "Responder a comentarios y mensajes de forma amable y profesional",
+        "Hacer seguimiento de lo que funciona y proponer mejoras",
+        "Mantener la coherencia de nuestro tono y de nuestros recursos visuales en todos los canales"
+      ],
+      "learn": [
+        "Cómo planificar un calendario de contenidos",
+        "Cómo escribir para distintas plataformas y audiencias",
+        "Cómo leer cifras básicas de rendimiento y actuar en consecuencia",
+        "Cómo comunica su trabajo una pequeña empresa de tecnología"
+      ],
+      "requirements": [
+        "Estar estudiando marketing, comunicación o una carrera relacionada, o haber terminado recientemente",
+        "Buena redacción en inglés; otros idiomas son un plus",
+        "Experiencia creando o gestionando contenido para una página o cuenta, aunque sea personal o de estudiantes",
+        "Familiaridad con las principales plataformas sociales",
+        "Creatividad, responsabilidad y atención al detalle",
+        "Poder dedicar 40 horas semanales, trabajando en remoto"
+      ],
+      "bonus": [
+        "Experiencia con Canva, CapCut o herramientas similares",
+        "Edición básica de fotos o vídeo",
+        "Interés por la tecnología y el software"
+      ],
+      "tools": [
+        "Facebook / Instagram",
+        "LinkedIn",
+        "TikTok / YouTube",
+        "Canva",
+        "CapCut / herramientas de edición de vídeo"
+      ],
+      "applyUrl": "https://forms.gle/H2SgY89nVL5NAprF7"
+    }
+  ],
+  "apply": {
+    "kicker": "Cómo presentar su solicitud",
+    "title": "Cuatro pasos, sin sorpresas",
+    "steps": [
+      {
+        "title": "Elija un puesto",
+        "desc": "Escoja el puesto que mejor se adapte a usted."
+      },
+      {
+        "title": "Rellene el formulario",
+        "desc": "Cada puesto tiene su propio formulario breve. Los desarrolladores comparten un perfil de GitHub y los diseñadores, un enlace a su portafolio."
+      },
+      {
+        "title": "Lo revisamos",
+        "desc": "Nuestro equipo lee todas las solicitudes."
+      },
+      {
+        "title": "Le respondemos",
+        "desc": "Nos ponemos en contacto por correo electrónico con los candidatos preseleccionados."
+      }
+    ]
+  }
+}

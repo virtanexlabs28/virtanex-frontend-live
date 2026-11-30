@@ -44,6 +44,12 @@
     "title": "Questions we hear most.",
     "cta": "Read all questions"
   },
+  "careers": {
+    "kicker": "We're hiring",
+    "title": "Join us as an intern.",
+    "description": "Four unpaid internships for students and fresh graduates: full-stack, mobile, UI/UX design, and social media. All positions are fully remote, at 40 hours per week.",
+    "cta": "See open positions"
+  },
   "cta": {
     "kicker": "Let's Talk",
     "title": "Have a project in mind?",

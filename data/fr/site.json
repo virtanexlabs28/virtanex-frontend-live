@@ -78,6 +78,10 @@
       "href": "/blog"
     },
     {
+      "label": "Carrières",
+      "href": "/careers"
+    },
+    {
       "label": "Contact",
       "href": "/contact"
     }
@@ -228,6 +232,17 @@
       "blurb": "Notes sur les décisions derrière nos projets de démonstration.",
       "metaTitle": "Blog",
       "metaDescription": "Courts articles de Virtanex Labs sur les décisions de conception et d'ingénierie derrière nos projets de démonstration."
+    },
+    "careers": {
+      "href": "/careers",
+      "kicker": "Carrières",
+      "title": "Apprenez en construisant de vraies choses.",
+      "description": "Nous ouvrons quatre postes de stage pour des étudiants et de jeunes diplômés. Choisissez le poste qui vous correspond et postulez avec un court formulaire. Tous les postes se font entièrement à distance, à raison de 40 heures par semaine.",
+      "image": "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Une petite équipe qui travaille ensemble autour d'une table avec des ordinateurs portables",
+      "blurb": "Quatre postes de stage pour étudiants et jeunes diplômés.",
+      "metaTitle": "Carrières",
+      "metaDescription": "Offres de stage chez Virtanex Labs : développeur full-stack, application mobile, design UI/UX et community manager. Des stages non rémunérés, avec de vrais projets et un mentor."
     }
   }
 }

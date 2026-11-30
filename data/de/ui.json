@@ -88,6 +88,10 @@
         "href": "/faq"
       },
       {
+        "label": "Karriere",
+        "href": "/careers"
+      },
+      {
         "label": "Kontakt",
         "href": "/contact"
       }
@@ -181,5 +185,29 @@
     "more": "Weitere Artikel",
     "readMore": "Artikel lesen",
     "cta": "Möchten Sie über Ihr eigenes Projekt sprechen?"
+  },
+  "careers": {
+    "unpaid": "Unbezahltes Praktikum",
+    "remote": "Vollständig remote",
+    "apply": "Für diese Stelle bewerben",
+    "doing": "Ihre Aufgaben",
+    "opens": "Öffnet das Bewerbungsformular in einem neuen Tab",
+    "privacy": "Ihre Bewerbung wird mit Google Forms erfasst und nur für die Personalauswahl verwendet. Siehe unsere {link}.",
+    "privacyLink": "Datenschutzerklärung",
+    "details": "Details ansehen",
+    "back": "Zurück zu allen Stellen",
+    "about": "Über die Stelle",
+    "learn": "Was Sie lernen",
+    "requirements": "Was wir suchen",
+    "bonus": "Von Vorteil",
+    "tools": "Tools und Kenntnisse",
+    "process": "So läuft die Auswahl ab",
+    "others": "Weitere offene Stellen",
+    "glance": "Auf einen Blick",
+    "location": "Ort",
+    "hours": "Arbeitszeit",
+    "hoursValue": "40 Stunden pro Woche",
+    "pay": "Vergütung",
+    "payValue": "Unbezahlt"
   }
 }

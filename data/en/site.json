@@ -78,6 +78,10 @@
       "href": "/blog"
     },
     {
+      "label": "Careers",
+      "href": "/careers"
+    },
+    {
       "label": "Contact",
       "href": "/contact"
     }
@@ -228,6 +232,17 @@
       "blurb": "Notes on the decisions behind our demo projects.",
       "metaTitle": "Blog",
       "metaDescription": "Short articles from Virtanex Labs on the design and engineering decisions behind our demo projects."
+    },
+    "careers": {
+      "href": "/careers",
+      "kicker": "Careers",
+      "title": "Learn by building real things.",
+      "description": "We are opening four internship positions for students and fresh graduates. Pick the role that fits you and apply with a short form. All positions are fully remote, at 40 hours per week.",
+      "image": "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "A small team working together at a table with laptops",
+      "blurb": "Four internship positions for students and fresh graduates.",
+      "metaTitle": "Careers",
+      "metaDescription": "Internship positions at Virtanex Labs: full-stack developer, mobile application, UI/UX design, and social media manager. Unpaid internships with real projects and mentorship."
     }
   }
 }

@@ -88,6 +88,10 @@
         "href": "/faq"
       },
       {
+        "label": "Careers",
+        "href": "/careers"
+      },
+      {
         "label": "Contact",
         "href": "/contact"
       }
@@ -181,5 +185,29 @@
     "more": "More articles",
     "readMore": "Read article",
     "cta": "Want to talk about your own project?"
+  },
+  "careers": {
+    "unpaid": "Unpaid internship",
+    "remote": "Fully remote",
+    "apply": "Apply for this role",
+    "doing": "What you will do",
+    "opens": "Opens the application form in a new tab",
+    "privacy": "Your application is collected with Google Forms and used only for recruiting. See our {link}.",
+    "privacyLink": "Privacy Policy",
+    "details": "View details",
+    "back": "Back to all positions",
+    "about": "About the role",
+    "learn": "What you will learn",
+    "requirements": "What we look for",
+    "bonus": "Nice to have",
+    "tools": "Tools and skills",
+    "process": "How selection works",
+    "others": "Other open positions",
+    "glance": "At a glance",
+    "location": "Location",
+    "hours": "Working time",
+    "hoursValue": "40 hours per week",
+    "pay": "Pay",
+    "payValue": "Unpaid"
   }
 }

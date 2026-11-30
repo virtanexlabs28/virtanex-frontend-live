@@ -88,6 +88,10 @@
         "href": "/faq"
       },
       {
+        "label": "Ura",
+        "href": "/careers"
+      },
+      {
         "label": "Yhteystiedot",
         "href": "/contact"
       }
@@ -181,5 +185,29 @@
     "more": "Lisää artikkeleita",
     "readMore": "Lue artikkeli",
     "cta": "Haluatko keskustella omasta projektistasi?"
+  },
+  "careers": {
+    "unpaid": "Palkaton harjoittelu",
+    "remote": "Täysin etänä",
+    "apply": "Hae tähän rooliin",
+    "doing": "Mitä teet",
+    "opens": "Avaa hakulomakkeen uuteen välilehteen",
+    "privacy": "Hakemuksesi kerätään Google Forms -palvelulla ja sitä käytetään vain rekrytointiin. Lue {link}.",
+    "privacyLink": "tietosuojaselosteemme",
+    "details": "Katso lisätiedot",
+    "back": "Takaisin avoimiin paikkoihin",
+    "about": "Tietoa roolista",
+    "learn": "Mitä opit",
+    "requirements": "Mitä etsimme",
+    "bonus": "Eduksi",
+    "tools": "Työkalut ja taidot",
+    "process": "Näin valinta etenee",
+    "others": "Muut avoimet paikat",
+    "glance": "Pähkinänkuoressa",
+    "location": "Sijainti",
+    "hours": "Työaika",
+    "hoursValue": "40 tuntia viikossa",
+    "pay": "Palkka",
+    "payValue": "Palkaton"
   }
 }

@@ -13,6 +13,7 @@ import {
   WorkPreview,
 } from '@/components/sections/home-sections';
 import { BlogPreview } from '@/components/sections/blog-section';
+import { CareersBand } from '@/components/sections/careers-section';
 import { CtaBand } from '@/components/sections/cta-band';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -33,6 +34,7 @@ export default function Home() {
       <WhyPreview />
       <BlogPreview />
       <FaqPreview />
+      <CareersBand />
       <CtaBand />
     </>
   );

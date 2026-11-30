@@ -1,0 +1,251 @@
+{
+  "metaTitle": "Ura",
+  "metaDescription": "Harjoittelupaikat Virtanex Labsilla: full-stack-kehittäjä, mobiilisovellus, UI/UX-suunnittelu ja sosiaalisen median hoitaja. Palkattomat harjoittelut, joissa pääset oikeisiin projekteihin ja saat mentoroinnin. Kaikki paikat tehdään täysin etänä, 40 tuntia viikossa.",
+  "notice": {
+    "title": "Huomaa: nämä ovat palkattomia harjoittelupaikkoja",
+    "body": "Harjoittelu on palkatonta. Vastineeksi pääset oikeisiin projekteihin, opit mentorilta ja kartutat kokemusta, jonka voit näyttää muillekin. Hyvin pärjääviä harjoittelijoita voidaan harkita kokoaikaisiin tehtäviin meillä. Työ tehdään täysin etänä ja siihen kuluu 40 tuntia viikossa, joten voit osallistua mistä päin maailmaa tahansa."
+  },
+  "perks": {
+    "kicker": "Mitä saat",
+    "title": "Mitä harjoittelu meillä antaa sinulle",
+    "items": [
+      {
+        "title": "Oikeita projekteja",
+        "desc": "Työskentelet oikeiden projektien parissa, et koulutusta varten keksittyjen harjoitusten."
+      },
+      {
+        "title": "Mentori",
+        "desc": "Kokenut tiimin jäsen ohjaa työtäsi ja antaa sinulle säännöllisesti palautetta."
+      },
+      {
+        "title": "Kokemusta, jonka voit näyttää",
+        "desc": "Harjoittelun jälkeen sinulla on töitä, jotka voit lisätä portfolioosi ja joista voit puhua työhaastatteluissa."
+      },
+      {
+        "title": "Polku kokoaikaiseen työhön",
+        "desc": "Hyvin pärjääviä harjoittelijoita voidaan harkita kokoaikaisiin tehtäviin meillä."
+      }
+    ]
+  },
+  "rolesIntro": {
+    "kicker": "Avoimet paikat",
+    "title": "Neljä harjoittelupaikkaa, jokaiselle tekijätyypille omansa.",
+    "description": "Jokaisella roolilla on oma lyhyt hakulomakkeensa. Valitse itsellesi sopivin."
+  },
+  "roles": [
+    {
+      "id": "full-stack-developer",
+      "icon": "Code2",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Kehittäjä kirjoittaa koodia kannettavalla",
+      "title": "Full-stack-kehittäjäharjoittelija",
+      "summary": "Auta rakentamaan verkkosovelluksia sekä käyttöliittymän että taustajärjestelmän puolella.",
+      "points": [
+        "Rakennat ja parannat verkkosovellusten ominaisuuksia",
+        "Työskentelet rajapintojen, tietokantojen ja moderneilla verkkotyökaluilla",
+        "Osallistut koodikatselmointeihin ja opit hyviä ohjelmistokehityksen tapoja"
+      ],
+      "overview": "Full-stack-kehittäjäharjoittelijana työskentelet oikeiden verkkosovellusten parissa, käyttäjän näkemästä näkymästä sen taustalla olevaan dataan. Työskentelet mentorin kanssa, otat vastaan selkeästi rajattuja tehtäviä ja näet työsi katselmoitavan ja julkaistavan.",
+      "responsibilities": [
+        "Rakennat ja parannat verkkosovellusten ominaisuuksia sekä käyttöliittymän että taustajärjestelmän puolella",
+        "Työskentelet rajapintojen ja tietokantojen kanssa ja yhdistät ne käyttöliittymään",
+        "Kirjoitat selkeää, luettavaa koodia ja testejä rakentamillesi ominaisuuksille",
+        "Osallistut koodikatselmointeihin ja reagoit saamaasi palautteeseen",
+        "Kirjoitat lyhyitä päivityksiä edistymisestäsi"
+      ],
+      "learn": [
+        "Miten oikea verkkoprojekti suunnitellaan, rakennetaan ja julkaistaan",
+        "Hyvät tavat: versionhallinta, koodikatselmointi ja dokumentaatio",
+        "Miten käyttöliittymä ja taustajärjestelmä toimivat yhdessä",
+        "Miten tiimissä työskennellään etänä"
+      ],
+      "requirements": [
+        "Opiskelet tietotekniikkaan liittyvää alaa tai olet vastavalmistunut",
+        "Perustiedot JavaScriptistä tai TypeScriptistä ja siitä, miten verkko toimii",
+        "Jonkin verran kokemusta pienen projektin rakentamisesta, vaikka oma tai kurssityö",
+        "GitHub-profiili, josta näemme koodisi",
+        "Uteliaisuutta ja halua kysyä kysymyksiä",
+        "Mahdollisuus sitoutua 40 tuntiin viikossa etätyönä"
+      ],
+      "bonus": [
+        "Kokemusta Reactista tai Next.js:stä",
+        "Kokemusta Node.js:stä ja tietokannasta, kuten PostgreSQL tai MongoDB",
+        "Sujuvuutta toisten koodin lukemisessa"
+      ],
+      "tools": [
+        "React / Next.js",
+        "Node.js / NestJS / Express",
+        "PostgreSQL / MySQL",
+        "MongoDB",
+        "Git ja GitHub"
+      ],
+      "applyUrl": "https://forms.gle/L9nSkYcyJywGJxSS7"
+    },
+    {
+      "id": "mobile-application",
+      "icon": "Smartphone",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Käsi pitelee puhelinta, jonka näytöllä on sovelluksen kojelauta",
+      "title": "Mobiilisovellusharjoittelija",
+      "summary": "Auta rakentamaan ja parantamaan mobiilisovelluksia.",
+      "points": [
+        "Rakennat näkymiä ja ominaisuuksia mobiilisovelluksiin",
+        "Yhdistät sovelluksia rajapintoihin ja dataan",
+        "Testaat oikeilla laitteilla ja korjaat löytämäsi viat"
+      ],
+      "overview": "Mobiilisovellusharjoittelijana autat rakentamaan ja parantamaan puhelimilla toimivia sovelluksia. Työskentelet oikeiden näkymien ja ominaisuuksien parissa, testaat niitä oikeilla laitteilla ja opit, miten mobiilisovellus etenee ideasta asennettavaksi versioksi.",
+      "responsibilities": [
+        "Rakennat näkymiä ja ominaisuuksia mobiilisovelluksiin",
+        "Yhdistät sovelluksen rajapintoihin ja käsittelet dataa",
+        "Testaat oikeilla laitteilla ja korjaat löytämäsi ongelmat",
+        "Noudatat suunnitelmaa ja pidät käyttöliittymän sujuvana ja yhtenäisenä",
+        "Osallistut koodikatselmointeihin ja kirjoitat lyhyitä päivityksiä edistymisestäsi"
+      ],
+      "learn": [
+        "Miten mobiilisovellukset rakennetaan ja miten ne on jäsennelty",
+        "Miten sovellukset keskustelevat palvelimien kanssa ja tallentavat dataa",
+        "Miten testataan ja vianetsitään oikeilla laitteilla",
+        "Miten työskennellään suunnittelijoiden ja taustajärjestelmäkehittäjien kanssa"
+      ],
+      "requirements": [
+        "Opiskelet tietotekniikkaan liittyvää alaa tai olet vastavalmistunut",
+        "Perustiedot mobiilikehyksestä, kuten Flutter, React Native, Kotlin tai Swift",
+        "Vähintään yksi pieni sovellus tai projekti, jonka olet rakentanut, vaikka oma tai kurssityö",
+        "GitHub-profiili, josta näemme koodisi",
+        "Uteliaisuutta ja halua kysyä kysymyksiä",
+        "Mahdollisuus sitoutua 40 tuntiin viikossa etätyönä"
+      ],
+      "bonus": [
+        "Kokemusta Firebasesta tai REST-rajapinnoista",
+        "Julkaisemasi sovellus tai nauhoittamasi esittelyvideo",
+        "Kiinnostusta sovellussuunnitteluun ja käytettävyyteen"
+      ],
+      "tools": [
+        "Flutter / Dart",
+        "React Native",
+        "Kotlin / Java (Android)",
+        "Swift (iOS)",
+        "Firebase / REST-rajapinnat"
+      ],
+      "applyUrl": "https://forms.gle/NhhBc77cZGoJXcbg6"
+    },
+    {
+      "id": "ui-ux-design",
+      "icon": "Palette",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Käsin piirrettyjä luonnoksia sovellusnäkymistä",
+      "title": "UI/UX-suunnitteluharjoittelija",
+      "summary": "Auta suunnittelemaan käyttöliittymiä, jotka ovat selkeitä ja miellyttäviä käyttää.",
+      "points": [
+        "Teet rautalankamalleja, ulkoasuluonnoksia ja prototyyppejä",
+        "Autat rakentamaan ja ylläpitämään design-järjestelmää",
+        "Testaat suunnitelmia oikeilla käyttäjillä ja parannat niitä"
+      ],
+      "overview": "UI/UX-suunnitteluharjoittelijana autat muokkaamaan sitä, miltä tuotteemme näyttävät ja tuntuvat. Muutat ideat rautalankamalleiksi ja prototyypeiksi, testaat niitä oikeilla ihmisillä ja näet suunnitelmiesi toteutuvan.",
+      "responsibilities": [
+        "Teet rautalankamalleja, ulkoasuluonnoksia ja interaktiivisia prototyyppejä",
+        "Autat rakentamaan ja ylläpitämään design-järjestelmää, jotta näkymät pysyvät yhtenäisinä",
+        "Testaat suunnitelmia oikeilla käyttäjillä ja parannat niitä oppimasi perusteella",
+        "Työskentelet kehittäjien kanssa, jotta suunnitelmat toteutetaan tarkoitetulla tavalla",
+        "Esittelet työsi ja otat vastaan palautetta"
+      ],
+      "learn": [
+        "Miten suunnitteluprosessi etenee tutkimuksesta valmiisiin näkymiin",
+        "Miten suunnitellaan todellisten rajoitteiden, kuten ajan ja koodin, puitteissa",
+        "Miten suunnitelmia testataan ja miten löydöksiä hyödynnetään",
+        "Miten suunnittelijat ja kehittäjät työskentelevät yhdessä"
+      ],
+      "requirements": [
+        "Opiskelet suunnittelua tai siihen liittyvää alaa tai olet vastavalmistunut",
+        "Portfolio, jossa on muutama projekti (Behance, Figma tai Dribbble)",
+        "Käytännön osaamista Figmasta tai vastaavasta suunnittelutyökalusta",
+        "Ymmärrys käytettävyyden ja asettelun perusperiaatteista",
+        "Uteliaisuutta ja halua ottaa vastaan palautetta",
+        "Mahdollisuus sitoutua 40 tuntiin viikossa etätyönä"
+      ],
+      "bonus": [
+        "Kokemusta design-järjestelmän rakentamisesta",
+        "Kokemusta käyttäjätutkimuksesta tai käytettävyystestauksesta",
+        "Perusymmärrys siitä, miten käyttöliittymäkoodi toimii"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD / Sketch",
+        "Adobe Photoshop / Illustrator",
+        "Canva",
+        "Prototyyppityökalut"
+      ],
+      "applyUrl": "https://forms.gle/UjUEnzZbLbKXhG7j9"
+    },
+    {
+      "id": "social-media-manager",
+      "icon": "Megaphone",
+      "image": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Kädet selaavat sosiaalisen median syötettä puhelimella kannettavan edessä",
+      "title": "Sosiaalisen median harjoittelija",
+      "summary": "Auta kertomaan tarinaamme ja kasvattamaan näkyvyyttämme verkossa.",
+      "points": [
+        "Suunnittelet ja kirjoitat julkaisuja sosiaalisen median kanaviimme",
+        "Teet yksinkertaisia kuvituksia ja lyhyttä sisältöä",
+        "Seuraat, mikä toimii, ja ehdotat parannuksia"
+      ],
+      "overview": "Sosiaalisen median harjoittelijana autat meitä kertomaan tarinamme ja tavoittamaan oikeat ihmiset. Suunnittelet ja kirjoitat sisältöä, teet yksinkertaisia kuvituksia ja opit siitä, mitä luvut kertovat.",
+      "responsibilities": [
+        "Suunnittelet ja kirjoitat julkaisuja sosiaalisen median kanaviimme",
+        "Teet yksinkertaisia kuvituksia ja lyhyttä sisältöä",
+        "Vastaat kommentteihin ja viesteihin ystävällisesti ja ammattimaisesti",
+        "Seuraat, mikä toimii, ja ehdotat parannuksia",
+        "Pidät sävymme ja ilmeemme yhtenäisenä kaikissa kanavissa"
+      ],
+      "learn": [
+        "Miten sisältökalenteri suunnitellaan",
+        "Miten kirjoitetaan eri alustoille ja yleisöille",
+        "Miten luetaan suorituskyvyn peruslukuja ja toimitaan niiden mukaan",
+        "Miten pieni teknologiayritys viestii työstään"
+      ],
+      "requirements": [
+        "Opiskelet markkinointia, viestintää tai siihen liittyvää alaa tai olet vastavalmistunut",
+        "Hyvä englannin kirjoitustaito; muut kielet ovat plussaa",
+        "Kokemusta sivun tai tilin sisällön luomisesta tai hallinnoinnista, vaikka oma tai opiskelijajärjestön tili",
+        "Tuntemus tärkeimmistä sosiaalisen median alustoista",
+        "Luovuutta, luotettavuutta ja tarkkuutta",
+        "Mahdollisuus sitoutua 40 tuntiin viikossa etätyönä"
+      ],
+      "bonus": [
+        "Kokemusta Canvasta, CapCutista tai vastaavista työkaluista",
+        "Valokuvien tai videoiden perusmuokkausta",
+        "Kiinnostusta teknologiaan ja ohjelmistoihin"
+      ],
+      "tools": [
+        "Facebook / Instagram",
+        "LinkedIn",
+        "TikTok / YouTube",
+        "Canva",
+        "CapCut / videoeditointityökalut"
+      ],
+      "applyUrl": "https://forms.gle/H2SgY89nVL5NAprF7"
+    }
+  ],
+  "apply": {
+    "kicker": "Näin haet",
+    "title": "Neljä vaihetta, ei yllätyksiä",
+    "steps": [
+      {
+        "title": "Valitse rooli",
+        "desc": "Valitse itsellesi sopivin paikka."
+      },
+      {
+        "title": "Täytä lomake",
+        "desc": "Jokaisella roolilla on oma lyhyt lomakkeensa. Kehittäjät jakavat GitHub-profiilinsa ja suunnittelijat portfolionsa linkin."
+      },
+      {
+        "title": "Käymme hakemuksen läpi",
+        "desc": "Tiimimme lukee jokaisen hakemuksen."
+      },
+      {
+        "title": "Vastaamme sinulle",
+        "desc": "Otamme yhteyttä sähköpostitse niihin hakijoihin, jotka etenevät jatkoon."
+      }
+    ]
+  }
+}

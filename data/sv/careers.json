@@ -1,0 +1,251 @@
+{
+  "metaTitle": "Karriär",
+  "metaDescription": "Praktikplatser hos Virtanex Labs: fullstackutvecklare, mobilapplikation, UI/UX-design och sociala medier. Obetalda praktikplatser med riktiga projekt och handledning. Alla tjänster är helt på distans, 40 timmar per vecka.",
+  "notice": {
+    "title": "Observera: praktikplatserna är obetalda",
+    "body": "Praktikplatserna är obetalda. I gengäld arbetar du med riktiga projekt, lär dig av en mentor och bygger upp erfarenhet som du kan visa upp. Praktikanter som presterar bra kan komma i fråga för en heltidsanställning hos oss. Arbetet sker helt på distans och omfattar 40 timmar per vecka, så du kan delta varifrån som helst."
+  },
+  "perks": {
+    "kicker": "Det här får du",
+    "title": "Det här ger en praktikplats hos oss",
+    "items": [
+      {
+        "title": "Riktiga projekt",
+        "desc": "Du arbetar med verkligt projektarbete, inte påhittade övningar."
+      },
+      {
+        "title": "En mentor",
+        "desc": "En erfaren person i teamet vägleder ditt arbete och ger dig regelbunden feedback."
+      },
+      {
+        "title": "Erfarenhet du kan visa upp",
+        "desc": "Du avslutar med arbete som du kan lägga i en portfolio och prata om på anställningsintervjuer."
+      },
+      {
+        "title": "En väg mot heltid",
+        "desc": "Den som presterar starkt kan komma i fråga för en heltidsanställning hos oss."
+      }
+    ]
+  },
+  "rolesIntro": {
+    "kicker": "Lediga platser",
+    "title": "Fyra praktikplatser, en för varje sorts byggare.",
+    "description": "Varje roll har sitt eget korta ansökningsformulär. Välj den som passar dig bäst."
+  },
+  "roles": [
+    {
+      "id": "full-stack-developer",
+      "icon": "Code2",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "En utvecklare skriver kod på en bärbar dator",
+      "title": "Praktikant, fullstackutvecklare",
+      "summary": "Hjälp till att bygga webbapplikationer, både frontend och backend.",
+      "points": [
+        "Bygg och förbättra funktioner i webbapplikationer",
+        "Arbeta med API:er, databaser och moderna webbverktyg",
+        "Delta i kodgranskningar och lär dig goda arbetsvanor inom programutveckling"
+      ],
+      "overview": "Som praktikant inom fullstackutveckling arbetar du med riktiga webbapplikationer, från skärmen som användaren ser till datan bakom den. Du arbetar tillsammans med en mentor, tar dig an väl avgränsade uppgifter och får se ditt arbete granskas och släppas.",
+      "responsibilities": [
+        "Bygga och förbättra funktioner i webbapplikationer, både i frontend och backend",
+        "Arbeta med API:er och databaser och koppla dem till gränssnittet",
+        "Skriva ren, läsbar kod och tester för det du bygger",
+        "Delta i kodgranskningar och ta hand om feedback",
+        "Dela korta skriftliga uppdateringar om hur det går för dig"
+      ],
+      "learn": [
+        "Hur ett riktigt webbprojekt planeras, byggs och släpps",
+        "Goda arbetsvanor: versionshantering, kodgranskning och dokumentation",
+        "Hur frontend och backend hänger ihop",
+        "Hur man arbetar i ett team på distans"
+      ],
+      "requirements": [
+        "Du studerar ett datarelaterat ämne eller har nyligen tagit examen",
+        "Grundläggande kunskaper i JavaScript eller TypeScript och i hur webben fungerar",
+        "Viss erfarenhet av att bygga ett litet projekt, även ett privat eller ett skolprojekt",
+        "En GitHub-profil där vi kan se din kod",
+        "Nyfikenhet och en vilja att ställa frågor",
+        "Möjlighet att arbeta 40 timmar per vecka på distans"
+      ],
+      "bonus": [
+        "Erfarenhet av React eller Next.js",
+        "Erfarenhet av Node.js och en databas som PostgreSQL eller MongoDB",
+        "Du är van vid att läsa andras kod"
+      ],
+      "tools": [
+        "React / Next.js",
+        "Node.js / NestJS / Express",
+        "PostgreSQL / MySQL",
+        "MongoDB",
+        "Git och GitHub"
+      ],
+      "applyUrl": "https://forms.gle/L9nSkYcyJywGJxSS7"
+    },
+    {
+      "id": "mobile-application",
+      "icon": "Smartphone",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "En hand håller en mobil som visar en apps översikt",
+      "title": "Praktikant, mobilapplikationer",
+      "summary": "Hjälp till att bygga och förbättra mobilapplikationer.",
+      "points": [
+        "Bygg skärmar och funktioner för mobilappar",
+        "Koppla appar till API:er och data",
+        "Testa på riktiga enheter och åtgärda det du hittar"
+      ],
+      "overview": "Som praktikant inom mobilapplikationer hjälper du till att bygga och förbättra appar som körs på mobiltelefoner. Du arbetar med riktiga skärmar och funktioner, testar dem på riktiga enheter och lär dig hur en mobilapp går från idé till en version som folk kan installera.",
+      "responsibilities": [
+        "Bygga skärmar och funktioner för mobilappar",
+        "Koppla appen till API:er och hantera data",
+        "Testa på riktiga enheter och åtgärda de problem du hittar",
+        "Följa designen och hålla gränssnittet smidigt och enhetligt",
+        "Delta i kodgranskningar och dela korta uppdateringar om hur det går"
+      ],
+      "learn": [
+        "Hur mobilappar är uppbyggda och byggs",
+        "Hur appar kommunicerar med servrar och lagrar data",
+        "Hur man testar och felsöker på riktiga enheter",
+        "Hur man arbetar med designers och backendutvecklare"
+      ],
+      "requirements": [
+        "Du studerar ett datarelaterat ämne eller har nyligen tagit examen",
+        "Grundläggande kunskaper i ett ramverk för mobilutveckling som Flutter, React Native, Kotlin eller Swift",
+        "Minst en liten app eller ett projekt som du har byggt, även ett privat eller ett skolprojekt",
+        "En GitHub-profil där vi kan se din kod",
+        "Nyfikenhet och en vilja att ställa frågor",
+        "Möjlighet att arbeta 40 timmar per vecka på distans"
+      ],
+      "bonus": [
+        "Erfarenhet av Firebase eller REST API:er",
+        "En app eller en demovideo som du har publicerat eller spelat in",
+        "Intresse för apddesign och användbarhet"
+      ],
+      "tools": [
+        "Flutter / Dart",
+        "React Native",
+        "Kotlin / Java (Android)",
+        "Swift (iOS)",
+        "Firebase / REST API:er"
+      ],
+      "applyUrl": "https://forms.gle/NhhBc77cZGoJXcbg6"
+    },
+    {
+      "id": "ui-ux-design",
+      "icon": "Palette",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Handritade skisser av appskärmar",
+      "title": "Praktikant, UI/UX-design",
+      "summary": "Hjälp till att designa gränssnitt som är tydliga och trevliga att använda.",
+      "points": [
+        "Skapa wireframes, mockups och prototyper",
+        "Hjälp till att bygga och underhålla ett designsystem",
+        "Testa designer med riktiga användare och förbättra dem"
+      ],
+      "overview": "Som praktikant inom UI/UX-design hjälper du till att forma hur våra produkter ser ut och känns. Du förvandlar idéer till wireframes och prototyper, testar dem med riktiga människor och får se dina designer byggas.",
+      "responsibilities": [
+        "Skapa wireframes, mockups och interaktiva prototyper",
+        "Hjälpa till att bygga och underhålla ett designsystem så att skärmarna förblir enhetliga",
+        "Testa designer med riktiga användare och förbättra dem utifrån det du lär dig",
+        "Arbeta med utvecklare så att designerna byggs som tänkt",
+        "Presentera ditt arbete och ta emot feedback på det"
+      ],
+      "learn": [
+        "Hur en designprocess går till, från research till färdiga skärmar",
+        "Hur man designar inom verkliga begränsningar som tid och kod",
+        "Hur man testar designer och använder det man hittar",
+        "Hur designers och utvecklare arbetar tillsammans"
+      ],
+      "requirements": [
+        "Du studerar design eller ett närliggande ämne eller har nyligen tagit examen",
+        "En portfolio med några projekt (Behance, Figma eller Dribbble)",
+        "Goda kunskaper i Figma eller ett liknande designverktyg",
+        "Förståelse för grundläggande principer om användbarhet och layout",
+        "Nyfikenhet och en vilja att ta emot feedback",
+        "Möjlighet att arbeta 40 timmar per vecka på distans"
+      ],
+      "bonus": [
+        "Erfarenhet av att bygga ett designsystem",
+        "Erfarenhet av användarundersökningar eller användbarhetstester",
+        "Grundläggande förståelse för hur frontendkod fungerar"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD / Sketch",
+        "Adobe Photoshop / Illustrator",
+        "Canva",
+        "Prototypverktyg"
+      ],
+      "applyUrl": "https://forms.gle/UjUEnzZbLbKXhG7j9"
+    },
+    {
+      "id": "social-media-manager",
+      "icon": "Megaphone",
+      "image": "https://images.unsplash.com/photo-1726066012749-f81bf4422d4e?auto=format&fit=crop&w=1800&q=75",
+      "imageAlt": "Händer som bläddrar i ett flöde på sociala medier på en mobil framför en bärbar dator",
+      "title": "Praktikant, sociala medier",
+      "summary": "Hjälp till att berätta vår historia och stärka vår närvaro online.",
+      "points": [
+        "Planera och skriv inlägg för våra sociala kanaler",
+        "Skapa enkel grafik och kort innehåll",
+        "Följ upp vad som fungerar och föreslå förbättringar"
+      ],
+      "overview": "Som praktikant inom sociala medier hjälper du oss att berätta vår historia och nå rätt människor. Du planerar och skriver innehåll, skapar enkel grafik och lär dig av vad siffrorna visar.",
+      "responsibilities": [
+        "Planera och skriva inlägg för våra sociala kanaler",
+        "Skapa enkel grafik och kort innehåll",
+        "Svara på kommentarer och meddelanden på ett vänligt och professionellt sätt",
+        "Följa upp vad som fungerar och föreslå förbättringar",
+        "Hålla vår ton och våra bilder enhetliga i alla kanaler"
+      ],
+      "learn": [
+        "Hur man planerar en innehållskalender",
+        "Hur man skriver för olika plattformar och målgrupper",
+        "Hur man läser grundläggande resultatsiffror och agerar på dem",
+        "Hur ett litet teknikföretag kommunicerar sitt arbete"
+      ],
+      "requirements": [
+        "Du studerar marknadsföring, kommunikation eller ett närliggande ämne eller har nyligen tagit examen",
+        "God skrivförmåga på engelska; andra språk är en fördel",
+        "Erfarenhet av att skapa eller sköta innehåll för en sida eller ett konto, även ett privat eller ett studentkonto",
+        "Kännedom om de största sociala plattformarna",
+        "Kreativitet, pålitlighet och känsla för detaljer",
+        "Möjlighet att arbeta 40 timmar per vecka på distans"
+      ],
+      "bonus": [
+        "Erfarenhet av Canva, CapCut eller liknande verktyg",
+        "Grundläggande foto- eller videoredigering",
+        "Intresse för teknik och mjukvara"
+      ],
+      "tools": [
+        "Facebook / Instagram",
+        "LinkedIn",
+        "TikTok / YouTube",
+        "Canva",
+        "CapCut / videoredigeringsverktyg"
+      ],
+      "applyUrl": "https://forms.gle/H2SgY89nVL5NAprF7"
+    }
+  ],
+  "apply": {
+    "kicker": "Så ansöker du",
+    "title": "Fyra steg, inga överraskningar",
+    "steps": [
+      {
+        "title": "Välj en roll",
+        "desc": "Välj den tjänst som passar dig bäst."
+      },
+      {
+        "title": "Fyll i formuläret",
+        "desc": "Varje roll har sitt eget korta formulär. Utvecklare delar en GitHub-profil och designers en länk till sin portfolio."
+      },
+      {
+        "title": "Vi går igenom ansökan",
+        "desc": "Vårt team läser varje ansökan."
+      },
+      {
+        "title": "Vi svarar",
+        "desc": "Vi kontaktar utvalda kandidater via e-post."
+      }
+    ]
+  }
+}
