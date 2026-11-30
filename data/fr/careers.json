@@ -1,9 +1,9 @@
 {
   "metaTitle": "Carrières",
-  "metaDescription": "Offres de stage chez Virtanex Labs : développeur full-stack, application mobile, design UI/UX et community manager. De vrais projets et un mentor. Tous les postes se font entièrement à distance, à raison de 40 heures par semaine.",
+  "metaDescription": "Offres de stage chez Virtanex Labs : développeur full-stack, application mobile, design UI/UX et community manager. De vrais projets et un mentor. Tous les postes se font entièrement à distance.",
   "notice": {
     "title": "À noter : ces stages ne sont pas rémunérés",
-    "body": "Les stages ne sont pas rémunérés. En échange, vous travaillez sur de vrais projets, vous apprenez auprès d'un mentor et vous construisez une expérience que vous pouvez montrer. Les stagiaires qui se distinguent peuvent être envisagés pour des postes à temps plein chez nous. Le travail se fait entièrement à distance, à raison de 40 heures par semaine : vous pouvez participer de n'importe où."
+    "body": "Les stages ne sont pas rémunérés. En échange, vous travaillez sur de vrais projets, vous apprenez auprès d'un mentor et vous construisez une expérience que vous pouvez montrer. Les stagiaires qui se distinguent peuvent être envisagés pour des postes à temps plein chez nous. Le travail se fait entièrement à distance : vous pouvez participer de n'importe où."
   },
   "perks": {
     "kicker": "Ce que vous obtenez",
@@ -64,8 +64,7 @@
         "Connaissances de base en JavaScript ou TypeScript et du fonctionnement du web",
         "Une première expérience de création d'un petit projet, même personnel ou réalisé en cours",
         "Un profil GitHub où nous pouvons voir votre code",
-        "De la curiosité et l'envie de poser des questions",
-        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+        "De la curiosité et l'envie de poser des questions"
       ],
       "bonus": [
         "Expérience avec React ou Next.js",
@@ -112,8 +111,7 @@
         "Connaissances de base d'un framework mobile comme Flutter, React Native, Kotlin ou Swift",
         "Au moins une petite application ou un projet que vous avez réalisé, même personnel ou réalisé en cours",
         "Un profil GitHub où nous pouvons voir votre code",
-        "De la curiosité et l'envie de poser des questions",
-        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+        "De la curiosité et l'envie de poser des questions"
       ],
       "bonus": [
         "Expérience avec Firebase ou les API REST",
@@ -160,8 +158,7 @@
         "Un portfolio avec quelques projets (Behance, Figma ou Dribbble)",
         "Bonne maîtrise de Figma ou d'un outil de design similaire",
         "Une compréhension des principes de base de l'utilisabilité et de la mise en page",
-        "De la curiosité et l'envie d'accueillir les retours",
-        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+        "De la curiosité et l'envie d'accueillir les retours"
       ],
       "bonus": [
         "Expérience dans la création d'un design system",
@@ -208,8 +205,7 @@
         "Bonne expression écrite en anglais ; d'autres langues sont un plus",
         "Expérience de création ou de gestion de contenu pour une page ou un compte, même personnel ou étudiant",
         "Familiarité avec les principales plateformes de réseaux sociaux",
-        "Créativité, fiabilité et sens du détail",
-        "Pouvoir s'engager pour 40 heures par semaine, à distance"
+        "Créativité, fiabilité et sens du détail"
       ],
       "bonus": [
         "Expérience avec Canva, CapCut ou des outils similaires",

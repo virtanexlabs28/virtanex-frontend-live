@@ -1,9 +1,9 @@
 {
   "metaTitle": "Karriere",
-  "metaDescription": "Praktikumsstellen bei Virtanex Labs: Full-Stack-Entwicklung, mobile Anwendungen, UI/UX-Design und Social-Media-Management. Echte Projekte und Mentoring. Alle Stellen sind vollständig remote, mit 40 Stunden pro Woche.",
+  "metaDescription": "Praktikumsstellen bei Virtanex Labs: Full-Stack-Entwicklung, mobile Anwendungen, UI/UX-Design und Social-Media-Management. Echte Projekte und Mentoring. Alle Stellen sind vollständig remote.",
   "notice": {
     "title": "Bitte beachten Sie: Diese Praktika sind unbezahlt",
-    "body": "Die Praktika werden nicht vergütet. Im Gegenzug arbeiten Sie an echten Projekten, lernen von einer Mentorin oder einem Mentor und sammeln Erfahrung, die Sie vorzeigen können. Praktikantinnen und Praktikanten mit guten Leistungen können wir für eine Festanstellung in Betracht ziehen. Die Arbeit findet vollständig remote statt und umfasst 40 Stunden pro Woche, Sie können also von überall aus mitmachen."
+    "body": "Die Praktika werden nicht vergütet. Im Gegenzug arbeiten Sie an echten Projekten, lernen von einer Mentorin oder einem Mentor und sammeln Erfahrung, die Sie vorzeigen können. Praktikantinnen und Praktikanten mit guten Leistungen können wir für eine Festanstellung in Betracht ziehen. Die Arbeit findet vollständig remote statt, Sie können also von überall aus mitmachen."
   },
   "perks": {
     "kicker": "Was Sie bekommen",
@@ -64,8 +64,7 @@
         "Grundkenntnisse in JavaScript oder TypeScript und darin, wie das Web funktioniert",
         "Etwas Erfahrung mit einem kleinen Projekt, auch einem privaten oder aus dem Studium",
         "Ein GitHub-Profil, in dem wir Ihren Code sehen können",
-        "Neugier und die Bereitschaft, Fragen zu stellen",
-        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+        "Neugier und die Bereitschaft, Fragen zu stellen"
       ],
       "bonus": [
         "Erfahrung mit React oder Next.js",
@@ -112,8 +111,7 @@
         "Grundkenntnisse in einem mobilen Framework wie Flutter, React Native, Kotlin oder Swift",
         "Mindestens eine kleine App oder ein kleines Projekt, das Sie selbst entwickelt haben, auch ein privates oder aus dem Studium",
         "Ein GitHub-Profil, in dem wir Ihren Code sehen können",
-        "Neugier und die Bereitschaft, Fragen zu stellen",
-        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+        "Neugier und die Bereitschaft, Fragen zu stellen"
       ],
       "bonus": [
         "Erfahrung mit Firebase oder REST-APIs",
@@ -160,8 +158,7 @@
         "Ein Portfolio mit einigen Projekten (Behance, Figma oder Dribbble)",
         "Praktische Kenntnisse in Figma oder einem ähnlichen Designwerkzeug",
         "Ein Verständnis grundlegender Prinzipien von Benutzerfreundlichkeit und Layout",
-        "Neugier und die Bereitschaft, Feedback anzunehmen",
-        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+        "Neugier und die Bereitschaft, Feedback anzunehmen"
       ],
       "bonus": [
         "Erfahrung beim Aufbau eines Designsystems",
@@ -208,8 +205,7 @@
         "Gute Schreibfähigkeiten auf Englisch; weitere Sprachen sind ein Plus",
         "Erfahrung beim Erstellen oder Betreuen von Inhalten für eine Seite oder ein Konto, auch ein privates oder aus dem Studium",
         "Vertrautheit mit den wichtigsten Social-Media-Plattformen",
-        "Kreativität, Zuverlässigkeit und Liebe zum Detail",
-        "Die Möglichkeit, sich 40 Stunden pro Woche remote zu engagieren"
+        "Kreativität, Zuverlässigkeit und Liebe zum Detail"
       ],
       "bonus": [
         "Erfahrung mit Canva, CapCut oder ähnlichen Werkzeugen",

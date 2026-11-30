@@ -112,7 +112,6 @@ export function CareerRole({ id }: { id: string }) {
               <dl className="mb-8 divide-y divide-border rounded-xl border border-border text-sm">
                 {[
                   [t.location, t.remote],
-                  [t.hours, t.hoursValue],
                   [t.pay, t.payValue],
                 ].map(([label, value]) => (
                   <div key={label} className="flex items-center justify-between gap-4 px-4 py-3">

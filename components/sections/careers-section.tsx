@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowRight, ArrowUpRight, CheckCircle2, Clock } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -67,11 +67,6 @@ export function CareersRoles() {
                 </div>
                 <h3 className="font-fraunces text-2xl font-normal">{role.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-foreground/70 sm:text-base">{role.summary}</p>
-                <p className="mt-3 flex items-center gap-2 text-sm font-medium text-foreground/80">
-                  <Clock className="size-4 text-accent" aria-hidden="true" />
-                  {t.remote} · {t.hoursValue}
-                </p>
-
                 <h4 className="mb-3 mt-6 text-xs uppercase tracking-[0.2em] text-foreground/40">{t.doing}</h4>
                 <ul className="mb-8 space-y-2.5">
                   {role.points.map((p) => (

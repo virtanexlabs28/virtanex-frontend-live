@@ -1,9 +1,9 @@
 {
   "metaTitle": "Empleo",
-  "metaDescription": "Puestos de prácticas en Virtanex Labs: desarrollador full-stack, aplicaciones móviles, diseño UI/UX y community manager. Proyectos reales y mentoría. Todos los puestos son totalmente remotos, con 40 horas semanales.",
+  "metaDescription": "Puestos de prácticas en Virtanex Labs: desarrollador full-stack, aplicaciones móviles, diseño UI/UX y community manager. Proyectos reales y mentoría. Todos los puestos son totalmente remotos.",
   "notice": {
     "title": "Importante: son prácticas no remuneradas",
-    "body": "Las prácticas no son remuneradas. A cambio, trabajará en proyectos reales, aprenderá de un mentor y adquirirá experiencia que podrá mostrar. Quienes obtengan buenos resultados podrán ser tenidos en cuenta para oportunidades a tiempo completo con nosotros. El trabajo es totalmente remoto y ocupa 40 horas semanales, así que puedes participar desde cualquier lugar."
+    "body": "Las prácticas no son remuneradas. A cambio, trabajará en proyectos reales, aprenderá de un mentor y adquirirá experiencia que podrá mostrar. Quienes obtengan buenos resultados podrán ser tenidos en cuenta para oportunidades a tiempo completo con nosotros. El trabajo es totalmente remoto, así que puedes participar desde cualquier lugar."
   },
   "perks": {
     "kicker": "Qué obtiene",
@@ -64,8 +64,7 @@
         "Conocimientos básicos de JavaScript o TypeScript y de cómo funciona la web",
         "Alguna experiencia creando un proyecto pequeño, aunque sea personal o de clase",
         "Un perfil de GitHub donde podamos ver su código",
-        "Curiosidad y disposición para hacer preguntas",
-        "Poder dedicar 40 horas semanales, trabajando en remoto"
+        "Curiosidad y disposición para hacer preguntas"
       ],
       "bonus": [
         "Experiencia con React o Next.js",
@@ -112,8 +111,7 @@
         "Conocimientos básicos de un framework móvil como Flutter, React Native, Kotlin o Swift",
         "Al menos una aplicación o proyecto pequeño que haya creado, aunque sea personal o de clase",
         "Un perfil de GitHub donde podamos ver su código",
-        "Curiosidad y disposición para hacer preguntas",
-        "Poder dedicar 40 horas semanales, trabajando en remoto"
+        "Curiosidad y disposición para hacer preguntas"
       ],
       "bonus": [
         "Experiencia con Firebase o API REST",
@@ -160,8 +158,7 @@
         "Un portafolio con algunos proyectos (Behance, Figma o Dribbble)",
         "Conocimientos prácticos de Figma o de una herramienta de diseño similar",
         "Comprensión de los principios básicos de usabilidad y composición",
-        "Curiosidad y disposición para recibir comentarios",
-        "Poder dedicar 40 horas semanales, trabajando en remoto"
+        "Curiosidad y disposición para recibir comentarios"
       ],
       "bonus": [
         "Experiencia creando un sistema de diseño",
@@ -208,8 +205,7 @@
         "Buena redacción en inglés; otros idiomas son un plus",
         "Experiencia creando o gestionando contenido para una página o cuenta, aunque sea personal o de estudiantes",
         "Familiaridad con las principales plataformas sociales",
-        "Creatividad, responsabilidad y atención al detalle",
-        "Poder dedicar 40 horas semanales, trabajando en remoto"
+        "Creatividad, responsabilidad y atención al detalle"
       ],
       "bonus": [
         "Experiencia con Canva, CapCut o herramientas similares",
