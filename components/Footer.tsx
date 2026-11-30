@@ -117,7 +117,7 @@ export function Footer() {
 
         <div className="flex flex-col items-center justify-between gap-4 text-xs text-foreground/50 md:flex-row">
           <p className="text-center md:text-left">
-            <span className="font-fraunces text-sm text-foreground">{site.name}</span> · {site.motto} · © {site.founded}{' '}
+            <span translate="no" className="font-fraunces text-sm text-foreground">{site.name}</span> · {site.motto} · © {site.founded}{' '}
             {site.name}. {f.rights}{' '}
             <Link href="/privacy" className="underline underline-offset-4 transition-colors hover:text-accent">
               {f.privacy}

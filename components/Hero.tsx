@@ -58,6 +58,7 @@ export function Hero() {
         <h1
           className="font-fraunces font-medium text-[#E8E0D0] text-[18vw] sm:text-[16vw] md:text-[14vw] lg:text-[13vw] xl:text-[12vw] tracking-[-0.045em] leading-[0.9] text-center"
           aria-label="Virtanex Labs"
+          translate="no"
           style={{ letterSpacing: '-0.045em', lineHeight: 0.9 }}
         >
           <MagneticWord text="Virtanex" />

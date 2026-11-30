@@ -38,11 +38,12 @@ export function LanguageSwitcher({ variant = 'compact', className }: LanguageSwi
         )}
       >
         <Globe className="size-4 shrink-0 text-accent" aria-hidden="true" />
-        <span>{variant === 'compact' ? locale : localeMeta[locale].name}</span>
+        {/* translate="no": a browser page translator would turn "EN" into "I DON'T" on Finnish pages. */}
+        <span translate="no">{variant === 'compact' ? locale : localeMeta[locale].name}</span>
       </SelectTrigger>
       <SelectContent position="popper" align="end" className="z-[300]">
         {locales.map((l) => (
-          <SelectItem key={l} value={l} lang={l}>
+          <SelectItem key={l} value={l} lang={l} translate="no">
             {localeMeta[l].name}
           </SelectItem>
         ))}
