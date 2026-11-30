@@ -97,6 +97,10 @@ The site is available in English, Finnish, German, Swedish, French and Spanish (
 3. Only if the host sends no country header at all (local dev, a plain server): the browser's language.
 4. English.
 
+A link that already says `/en` (shared links, search results) is also sent to the local language, but only for a
+first-time visitor from one of those countries, using the country header alone (never the browser language), and
+never for someone who picked a language or for crawlers. Links in any other language are always respected.
+
 Vercel and Cloudflare send the country header automatically. On other hosting, make the proxy forward one of the
 headers listed in `COUNTRY_HEADERS`.
 
